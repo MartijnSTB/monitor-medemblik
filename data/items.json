@@ -1,12 +1,60 @@
 {
   "items": {
+    "f6ee9420b91be7aa1311f419c379a5a7680706e05688a9ae931c4a8573a4fe20": {
+      "title": "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente",
+      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/031b4cfd-b5a3-4552-9f6a-e1f4160dbdce",
+      "source": "Raadsportaal",
+      "gemeente": "medemblik",
+      "first_seen": "2026-11-27T14:01:31+00:00",
+      "updated": "2026-11-30T10:32:46+00:00",
+      "last_change": "2026-11-30T10:32:46+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-11-30",
+      "doc_date": "2026-11-27",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "47033fbed3771113678862bd33b87a9610aa2df54b2e23893520eb43400e3e10",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente"
+      ],
+      "bijlagen": [
+        {
+          "t": "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente",
+          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/dfb3cef5-7d7d-44eb-b96e-cda95583edba"
+        }
+      ],
+      "content_checked": "2026-11-30T10:32:46+00:00",
+      "kw_sig": "5ae1c58d6943|47033fbed3771113678862bd33b87a9610aa2df54b2e23893520eb43400e3e10|Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente|Ingekomen stukken",
+      "report_pass": "2026-11-30T00:01:27+00:00",
+      "changes": [
+        {
+          "at": "2026-11-30T10:32:46+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "DOC-26-1269286",
+            "Z-26-642343"
+          ],
+          "removed": [
+            "Relatie met"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "5b46b3fe76d21a2d2d22a52ea4b735e2cbf2deb2f40b0b34c815054531eed956": {
       "title": "Bekijk duurzame woningen in Opmeer of stel je eigen huis open",
       "url": "https://www.opmeer.nl/bekijk-duurzame-woningen-in-opmeer",
       "source": "Nieuws",
       "gemeente": "opmeer",
-      "first_seen": "2026-11-30T10:16:36+00:00",
-      "updated": "2026-11-30T10:16:36+00:00",
+      "first_seen": "2026-11-30T10:32:23+00:00",
+      "updated": "2026-11-30T10:32:23+00:00",
       "last_change": null,
       "hash": "",
       "revisions": 1,
@@ -19,8 +67,82 @@
       "excerpt": "Wil je jouw huis energiezuiniger maken en ben je benieuwd naar de mogelijkheden? Of heb je zelf al maatregelen genomen en wil je jouw ervaringen delen? Op zaterdag 31 oktober en zaterdag 7 november vinden de open dagen van de Nationale Duurzame Huizen Route plaats. Ook inwoners van Opmeer en omgeving kunnen meedoen.",
       "missing_count": 0,
       "text_hash": "23f7ad99faa7655ee3529d59d79adadc1d193f1a2fc56ebc4ac766408cde7733",
-      "content_checked": "2026-11-30T10:16:37+00:00",
+      "content_checked": "2026-11-30T10:32:34+00:00",
       "kw_sig": "5ae1c58d6943|23f7ad99faa7655ee3529d59d79adadc1d193f1a2fc56ebc4ac766408cde7733|Bekijk duurzame woningen in Opmeer of stel je eigen huis open|Wil je jouw huis energiezuiniger maken en ben je benieuwd naar de mogelijkheden? Of heb je zelf al maatregelen genomen en wil je jouw ervaringen delen? Op zaterdag 31 oktober en zaterdag 7 november vinden de open dagen van de Nationale Duurzame Huizen Route plaats. Ook inwoners van Opmeer en omgeving kunnen meedoen."
+    },
+    "e97f068c81af3b7fbf44ebd0da503bbe39b7cdbe64d6a4c53ac957e68f59b909": {
+      "title": "Iedereen verdient een thuis en perspectief",
+      "url": "https://opmeer.bestuurlijkeinformatie.nl/Reports/Item/a0457b5b-5ccb-448a-8ae6-e0a8ad6f0de0",
+      "source": "Raadsportaal",
+      "gemeente": "opmeer",
+      "first_seen": "2026-11-30T10:32:19+00:00",
+      "updated": "2026-11-30T10:32:19+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Moties · Aangenomen · VVD, PRO, Gemeentebelangen, Lokale Partij Opmeer · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-11-30",
+      "doc_date": "2026-11-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Besluitvormende raadsvergadering 05-11-2026 13. Motie vreemd over Iedereen verdient een thuis en perspectief",
+      "portefeuillehouder": "Wethouder Hagens",
+      "motie_status": "Aangenomen",
+      "indieners": "VVD, PRO, Gemeentebelangen, Lokale Partij Opmeer",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "f66403301d220311896ff9612537c4ef38fea234d674403b996267acf64ec9df",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie vreemd VVD, PRO, GB, LPO over Iedereen verdient een thuis en perspectief AANGENOMEN"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie vreemd VVD, PRO, GB, LPO over Iedereen verdient een thuis en perspectief AANGENOMEN",
+          "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/02c2cb31-db01-452e-b4e3-62bc8eb1f3f3"
+        }
+      ],
+      "content_checked": "2026-11-30T10:32:30+00:00",
+      "kw_sig": "5ae1c58d6943|f66403301d220311896ff9612537c4ef38fea234d674403b996267acf64ec9df|Iedereen verdient een thuis en perspectief|Moties · Aangenomen · VVD, PRO, Gemeentebelangen, Lokale Partij Opmeer · nog open"
+    },
+    "49a3a4417229e17031fd87e3fb721d38478bd91ecc648b22ce2eebc3e9d99147": {
+      "title": "Bereikbaarheid Noord-Holland Noord en behoud openstelling Houtribdijk voor zwaar wegverkeer",
+      "url": "https://opmeer.bestuurlijkeinformatie.nl/Reports/Item/cea98fd5-6c73-4ab0-8e56-2d51b6624847",
+      "source": "Raadsportaal",
+      "gemeente": "opmeer",
+      "first_seen": "2026-11-30T10:32:19+00:00",
+      "updated": "2026-11-30T10:32:19+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Moties · Aangenomen · VVD, Gemeentebelangen, Lokale Partij Opmeer · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-11-30",
+      "doc_date": "2026-11-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Besluitvormende raadsvergadering 05-11-2026 12. Motie vreemd over bereikbaarheid Noord-Holland Noord en behoud openstelling Houtribdijk voor zwaar wegverkeer",
+      "portefeuillehouder": "Wethouder Hagens",
+      "motie_status": "Aangenomen",
+      "indieners": "VVD, Gemeentebelangen, Lokale Partij Opmeer",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "715cf8c5c04202df6206bfb33c747704ead1bbde446e6047cc3ac98e324523c4",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie vreemd VVD, GB, LPO over Bereikbaarheid NHN behoud openstelling Houtribdijk AANGENOMEN"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie vreemd VVD, GB, LPO over Bereikbaarheid NHN behoud openstelling Houtribdijk AANGENOMEN",
+          "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/d3974cc5-800b-4181-a242-8d6a7aa213bd"
+        }
+      ],
+      "content_checked": "2026-11-30T10:32:33+00:00",
+      "kw_sig": "5ae1c58d6943|715cf8c5c04202df6206bfb33c747704ead1bbde446e6047cc3ac98e324523c4|Bereikbaarheid Noord-Holland Noord en behoud openstelling Houtribdijk voor zwaar wegverkeer|Moties · Aangenomen · VVD, Gemeentebelangen, Lokale Partij Opmeer · nog open"
     },
     "9de5306faa4818401d1a99932b6fc0a8bba2008559f0922f873a1472e012f8fd": {
       "title": "Raadsvragen Hart voor Medemblik Huisarts Andijk en heroverweging sloop Sorghvliet",
@@ -4014,39 +4136,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "5ae1c58d6943||Verlichte kerstroute van 35 kilometer brengt kerstsfeer naar Koggenland|"
     },
-    "f6ee9420b91be7aa1311f419c379a5a7680706e05688a9ae931c4a8573a4fe20": {
-      "title": "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente",
-      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/031b4cfd-b5a3-4552-9f6a-e1f4160dbdce",
-      "source": "Raadsportaal",
-      "gemeente": "medemblik",
-      "first_seen": "2026-11-27T14:01:31+00:00",
-      "updated": "2026-11-27T14:01:31+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Ingekomen stukken",
-      "kind": "overzichtsitem",
-      "rapport": "Ingekomen stukken",
-      "last_seen": "2026-11-30",
-      "doc_date": "2026-11-27",
-      "doc_date_label": "datum ingekomen",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "f78e310dbe8b8981336b4894a2949dbdd6754f82e27c6f49007dd43945ae9a0d",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente"
-      ],
-      "bijlagen": [
-        {
-          "t": "Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente",
-          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/dfb3cef5-7d7d-44eb-b96e-cda95583edba"
-        }
-      ],
-      "content_checked": "2026-11-30T04:32:19+00:00",
-      "kw_sig": "5ae1c58d6943|f78e310dbe8b8981336b4894a2949dbdd6754f82e27c6f49007dd43945ae9a0d|Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente|Ingekomen stukken",
-      "report_pass": "2026-11-30T00:01:27+00:00"
-    },
     "d66652ca527796b4d6126e7df0542247f41ff832690e6251e7a9eb5b39fb27c1": {
       "title": "Felicitatie en Handreiking",
       "url": "https://opmeer.bestuurlijkeinformatie.nl/Reports/Item/45073686-5da8-4c36-8977-429b79daf86c",
@@ -6425,7 +6514,7 @@
       "excerpt": "Oordeelsvormende raadsvergadering donderdag 26 november 2026 · agendapunt 6 Ruimtelijk uitgangspunten voor woningbouw vrijgekomen schoollocatie Hoogwoud",
       "missing_count": 0,
       "text_hash": "da78a23a0c22e38795a8934cd7c80143073143acd669d2b19a4abbba4f64a424",
-      "content_checked": "2026-11-30T04:32:20+00:00",
+      "content_checked": "2026-11-30T10:32:48+00:00",
       "kw_sig": "5ae1c58d6943|da78a23a0c22e38795a8934cd7c80143073143acd669d2b19a4abbba4f64a424|[17861] Afdoening schriftelijke vragen Kern8|Oordeelsvormende raadsvergadering donderdag 26 november 2026 · agendapunt 6 Ruimtelijk uitgangspunten voor woningbouw vrijgekomen schoollocatie Hoogwoud"
     },
     "e1e28eea10be920fff666515931f2e918e6f14bcc9d056e134fb43d6937a9d15": {
@@ -7644,7 +7733,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/2ab99e87-23e4-4cde-a5f5-fc8f8c90fca9"
         }
       ],
-      "content_checked": "2026-11-29T10:31:57+00:00",
+      "content_checked": "2026-11-30T10:32:41+00:00",
       "kw_sig": "5ae1c58d6943|36fddee9f01cd0b09e52b70067bda997cd55995a527d29daab5a09ff3b5d4238|Besluitenlijst collegevergadering 10 november 2026|Besluitenlijsten college",
       "report_pass": "2026-11-30T00:02:41+00:00"
     },
@@ -9165,7 +9254,7 @@
       "excerpt": "Arriva wordt vanaf 16 juli 2028 de nieuwe busvervoerder in NoordWest Noord-Holland. Dit is de uitkomst van de aanbesteding van het busvervoer in deze regio.",
       "missing_count": 0,
       "text_hash": "c3cd804610d902aed4ac32b02ee3cd7ad78c9a62717452a6f2010f62f94df95a",
-      "content_checked": "2026-11-30T04:32:21+00:00",
+      "content_checked": "2026-11-30T10:32:48+00:00",
       "kw_sig": "5ae1c58d6943|c3cd804610d902aed4ac32b02ee3cd7ad78c9a62717452a6f2010f62f94df95a|Busreizigers reizen vanaf juli 2028 met Arriva|Arriva wordt vanaf 16 juli 2028 de nieuwe busvervoerder in NoordWest Noord-Holland. Dit is de uitkomst van de aanbesteding van het busvervoer in deze regio."
     },
     "57be6f0454c72aa61fbd795df73ba40cd52dd5f52775b25d31c069bf5669cfe4": {
@@ -9217,7 +9306,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 5 Toezeggingen-, motie- en categorie 3 brievenlijst",
       "missing_count": 0,
       "text_hash": "331b5a9d3e1a91785a32425816cd52c0cae1e2ba073ef2cc1407a5cd857a93e7",
-      "content_checked": "2026-11-30T04:17:01+00:00",
+      "content_checked": "2026-11-30T10:32:44+00:00",
       "kw_sig": "5ae1c58d6943|331b5a9d3e1a91785a32425816cd52c0cae1e2ba073ef2cc1407a5cd857a93e7|00 Af te voeren moties, toezeggingen en cat. III brieven|Raadscommissie donderdag 3 december 2026 · agendapunt 5 Toezeggingen-, motie- en categorie 3 brievenlijst"
     },
     "9ba43ed070bac54d00944123aa5dd8767ab64a9d85d7b3ef5a1535aec254b7e4": {
@@ -46753,7 +46842,7 @@
       "excerpt": "Raadscommissie donderdag 1 oktober 2026 · vergaderdocumenten",
       "missing_count": 0,
       "text_hash": "421664cf119ed450586e476c300585ae0ba8d6acc273e57439cb99ed8a2fa737",
-      "content_checked": "2026-11-29T10:31:57+00:00",
+      "content_checked": "2026-11-30T10:32:43+00:00",
       "kw_sig": "5ae1c58d6943|421664cf119ed450586e476c300585ae0ba8d6acc273e57439cb99ed8a2fa737|Vastgestelde notulen raadscommissie 1 oktober 2026|Raadscommissie donderdag 1 oktober 2026 · vergaderdocumenten"
     },
     "5fbf6de2761083c3ce38692da98273a9300bd272cdb0872bd456fc6a3265e321": {
@@ -217825,46 +217914,46 @@
   "status": {
     "medemblik": {
       "Nieuws": {
-        "checked": "2026-11-30T10:16:02+00:00",
+        "checked": "2026-11-30T10:31:30+00:00",
         "ok": true,
         "count": 12,
         "note": "Alleen de eerste nieuwspagina (de 12 nieuwste berichten)."
       },
       "Collegebesluiten": {
-        "checked": "2026-11-30T10:16:03+00:00",
+        "checked": "2026-11-30T10:31:31+00:00",
         "ok": true,
         "count": 0,
         "note": "Alleen de besluiten op de huidige pagina; het archief met oudere besluiten niet."
       },
       "Openbare informatie": {
-        "checked": "2026-11-30T10:16:03+00:00",
+        "checked": "2026-11-30T10:31:32+00:00",
         "ok": true,
         "count": 4,
         "note": "Alleen de links op deze pagina."
       },
       "Raadsportaal": {
-        "checked": "2026-11-30T10:16:04+00:00",
+        "checked": "2026-11-30T10:31:33+00:00",
         "ok": true,
         "count": 30,
         "note": "Startpagina van het raadsportaal (vergaderingen en de nieuwste overzichtsitems)."
       },
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T10:15:34+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "ok": true,
         "count": 161,
         "new": 0,
         "note": "Laatste 30 dagen: 161 van 161 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T10:15:50+00:00",
+        "checked": "2026-11-30T10:31:17+00:00",
         "ok": false,
-        "count": 9,
+        "count": 8,
         "new": 0,
-        "error": "Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
-        "note": "9 van 18 vergaderingen in venster bijgewerkt; 404 documenten bekend. Dekking: vergaderingen van 2026-10-01 t/m 2027-01-14 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
+        "error": "Informatiebijeenkomst 2026-12-10: 403 Client Error: Forbidden for url: https://medemblik.bestu; Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
+        "note": "8 van 18 vergaderingen in venster bijgewerkt; 404 documenten bekend. Dekking: vergaderingen van 2026-10-01 t/m 2027-01-14 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-11-30T10:16:00+00:00",
+        "checked": "2026-11-30T10:31:29+00:00",
         "ok": true,
         "count": 301,
         "new": 0,
@@ -217872,32 +217961,32 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Informatienota's 2141, Ingekomen stukken 3188, Jaarplannen en jaarverslagen 1, Moties en amendementen 421, Raadsvragen 1417, Rekenkamer 54, Toezeggingen 337). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "In de media": {
-        "checked": "2026-11-30T10:16:04+00:00",
+        "checked": "2026-11-30T10:31:33+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-11-30T10:16:37+00:00",
+        "checked": "2026-11-30T10:32:48+00:00",
         "ok": true,
-        "count": 1,
+        "count": 9,
         "errors": 0,
-        "note": "1 documenten gecontroleerd (0 pdf), 2441 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "9 documenten gecontroleerd (3 pdf), 2443 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Meldingen": {
-        "checked": "2026-11-30T10:16:37+00:00",
+        "checked": "2026-11-30T10:32:49+00:00",
         "ok": true,
-        "note": "Pushmeldingen actief (ntfy); deze run 0 bericht(en). Dagelijkse samenvatting actief, elke dag vanaf 07:00 (laatste: 2026-11-30).",
+        "note": "Pushmeldingen actief (ntfy); deze run 1 bericht(en). Dagelijkse samenvatting actief, elke dag vanaf 07:00 (laatste: 2026-11-30).",
         "error": null
       },
       "Trefwoorden": {
-        "checked": "2026-11-30T10:16:37+00:00",
+        "checked": "2026-11-30T10:32:48+00:00",
         "ok": true,
-        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 1 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
+        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 4 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-11-30T10:16:36+00:00",
+        "checked": "2026-11-30T10:32:23+00:00",
         "ok": true,
         "count": 5,
         "note": "5 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
@@ -217913,21 +218002,21 @@
     },
     "koggenland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T10:16:06+00:00",
+        "checked": "2026-11-30T10:31:34+00:00",
         "ok": true,
         "count": 73,
         "new": 0,
         "note": "Laatste 30 dagen: 73 van 73 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-11-30T10:16:07+00:00",
+        "checked": "2026-11-30T10:31:41+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "Collegebesluiten": {
-        "checked": "2026-11-30T10:16:08+00:00",
+        "checked": "2026-11-30T10:31:42+00:00",
         "ok": true,
         "count": 254,
         "new": 0,
@@ -217935,35 +218024,35 @@
         "error": null
       },
       "Woo-verzoeken": {
-        "checked": "2026-11-30T10:16:08+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "ok": true,
         "count": 16,
         "note": "Alleen de links op de overzichtspagina Woo-verzoeken."
       },
       "In de media": {
-        "checked": "2026-11-30T10:16:08+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T10:16:06+00:00",
-        "ok": true,
-        "count": 0,
+        "checked": "2026-11-30T10:31:40+00:00",
+        "ok": false,
+        "count": 3,
         "new": 0,
-        "error": null,
-        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 0 vergaderpagina's bijgewerkt, 10 vergaderingen tussen 2026-10-01 en 2027-01-14, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "error": "Beeldvormende commissievergadering Bestuur en Bedrijfsvoering 2026-12-07: 500 Server Error: Internal Server Error for url: https://mar",
+        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 3 vergaderpagina's bijgewerkt, 10 vergaderingen tussen 2026-10-01 en 2027-01-14, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       }
     },
     "opmeer": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "ok": true,
         "count": 37,
         "new": 0,
         "note": "Laatste 30 dagen: 37 van 37 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-11-30T10:16:27+00:00",
+        "checked": "2026-11-30T10:32:12+00:00",
         "ok": false,
         "count": 8,
         "new": 0,
@@ -217971,22 +218060,22 @@
         "note": "8 van 9 vergaderingen in venster bijgewerkt; 163 documenten bekend. Dekking: vergaderingen van 2026-10-01 t/m 2027-01-14 (Besluitvormende raadsvergadering, Oordeelsvormende raadsvergadering, Beeldvormende bijeenkomst, Auditcommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-11-30T10:16:35+00:00",
+        "checked": "2026-11-30T10:32:22+00:00",
         "ok": true,
         "count": 402,
-        "new": 0,
+        "new": 2,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Amendementen 76, Belangrijke documenten 13, Besluitenlijsten burgemeester 3, Besluitenlijsten college 319, Ingekomen stukken 1207, Moties 88, Politieke vragen 74, Raadsinformatiebrieven 603, Thema's 25, Toezeggingen 96, Verslagen auditcommissie 2023-2025 11). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-11-30T10:16:36+00:00",
+        "checked": "2026-11-30T10:32:23+00:00",
         "ok": true,
         "count": 25,
         "new": 1,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-11-30T10:16:36+00:00",
+        "checked": "2026-11-30T10:32:23+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -309174,8 +309263,8 @@
       "url": "https://www.opmeer.nl/bekijk-duurzame-woningen-in-opmeer",
       "source": "Nieuws",
       "gemeente": "opmeer",
-      "first_seen": "2026-11-30T10:03:25+00:00",
-      "updated": "2026-11-30T10:03:25+00:00",
+      "first_seen": "2026-11-30T10:16:36+00:00",
+      "updated": "2026-11-30T10:16:36+00:00",
       "last_change": null,
       "hash": "",
       "revisions": 1,
@@ -309188,9 +309277,9 @@
       "excerpt": "Wil je jouw huis energiezuiniger maken en ben je benieuwd naar de mogelijkheden? Of heb je zelf al maatregelen genomen en wil je jouw ervaringen delen? Op zaterdag 31 oktober en zaterdag 7 november vinden de open dagen van de Nationale Duurzame Huizen Route plaats. Ook inwoners van Opmeer en omgeving kunnen meedoen.",
       "missing_count": 0,
       "text_hash": "23f7ad99faa7655ee3529d59d79adadc1d193f1a2fc56ebc4ac766408cde7733",
-      "content_checked": "2026-11-30T10:03:43+00:00",
+      "content_checked": "2026-11-30T10:16:37+00:00",
       "kw_sig": "5ae1c58d6943|23f7ad99faa7655ee3529d59d79adadc1d193f1a2fc56ebc4ac766408cde7733|Bekijk duurzame woningen in Opmeer of stel je eigen huis open|Wil je jouw huis energiezuiniger maken en ben je benieuwd naar de mogelijkheden? Of heb je zelf al maatregelen genomen en wil je jouw ervaringen delen? Op zaterdag 31 oktober en zaterdag 7 november vinden de open dagen van de Nationale Duurzame Huizen Route plaats. Ook inwoners van Opmeer en omgeving kunnen meedoen.",
-      "archived": "2026-11-30T10:15:32+00:00",
+      "archived": "2026-11-30T10:30:44+00:00",
       "archived_reason": "Menuknop, geen publicatie"
     },
     "e283d059c36ecb81df2661ab533c9aae85fa02a980c88178d26b514a5129e340": {
@@ -313104,7 +313193,7 @@
   "state": {
     "meetings": {
       "860d833d-742e-4b8d-b819-1b300455d480": {
-        "checked": "2026-11-30T10:15:34+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Gemeenteraad",
         "date": "2026-12-17",
         "label": "donderdag 17 december 2026",
@@ -313125,7 +313214,7 @@
         ]
       },
       "7a2ae701-743b-4c66-bc69-1ea646ee2483": {
-        "checked": "2026-11-30T10:15:34+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-26",
         "label": "donderdag 26 november 2026",
@@ -313146,7 +313235,7 @@
         ]
       },
       "8eadc9f7-a7ae-44ad-a78e-3596c9796e5d": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-12",
         "label": "donderdag 12 november 2026",
@@ -313266,7 +313355,7 @@
         "gemeente": "medemblik"
       },
       "bedc4215-5f41-43f8-809b-e789157c64fd": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Raadscommissie",
         "date": "2026-12-03",
         "label": "donderdag 3 december 2026",
@@ -313294,7 +313383,7 @@
         ]
       },
       "52fc513f-8776-427e-b9d9-426652329851": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Raadscommissie",
         "date": "2026-11-09",
         "label": "maandag 9 november 2026",
@@ -313313,7 +313402,7 @@
         ]
       },
       "dc765e1a-20fd-4c7a-97bb-0645c9bbf6f3": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Raadscommissie",
         "date": "2026-10-29",
         "label": "donderdag 29 oktober 2026",
@@ -313338,7 +313427,7 @@
         ]
       },
       "a66cbb1d-4930-42a1-9e01-300240cb0a8e": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Raadscommissie",
         "date": "2026-10-01",
         "label": "donderdag 1 oktober 2026",
@@ -313453,7 +313542,7 @@
         "gemeente": "medemblik"
       },
       "ffb84298-f0ef-4890-ba06-bf40c3c65e6b": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Presidium",
         "date": "2026-12-07",
         "label": "maandag 7 december 2026",
@@ -313597,7 +313686,7 @@
         "gemeente": "medemblik"
       },
       "1dc4ba0e-a89b-467e-b615-34fd5495c2a1": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "type": "Auditcommissie",
         "date": "2026-12-09",
         "label": "woensdag 9 december 2026",
@@ -313783,7 +313872,7 @@
         "gemeente": "medemblik"
       },
       "9e498f8b-07fb-4377-b5e8-9ffbcc166e5b": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-10",
@@ -313802,7 +313891,7 @@
         ]
       },
       "9db3d2d0-d809-425c-a0dc-b2b8e08c4ac2": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-11-05",
@@ -313907,7 +313996,7 @@
         "label": "donderdag 12 februari 2026"
       },
       "56ef18cd-49e9-4512-858b-8762d2fe88c5": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-11-26",
@@ -313934,7 +314023,7 @@
         ]
       },
       "c16dc8fa-97c1-4f3a-a428-0f8ce219a1a7": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-10-22",
@@ -313996,7 +314085,7 @@
         "label": "donderdag 29 januari 2026"
       },
       "9efff6d9-1f0a-488c-a27c-b1f54410f4bd": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-11-19",
@@ -314011,7 +314100,7 @@
         ]
       },
       "3887b37a-acde-404f-978e-f2a085b2810b": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-10-08",
@@ -314025,7 +314114,7 @@
         ]
       },
       "353dd21a-4688-48f6-b6b3-8352dc985d9a": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-10-01",
@@ -314071,7 +314160,7 @@
         "label": "donderdag 22 januari 2026"
       },
       "c62483ed-4da6-4fee-846f-29b58d90cf6c": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Auditcommissie",
         "date": "2026-10-06",
@@ -314101,7 +314190,7 @@
         "agenda": []
       },
       "2ec7cac3-575e-45c6-aacf-f9372f126ae4": {
-        "checked": "2026-11-30T10:00:54+00:00",
+        "checked": "2026-11-30T10:30:46+00:00",
         "gemeente": "medemblik",
         "type": "Informatiebijeenkomst",
         "date": "2026-12-10",
@@ -314133,7 +314222,7 @@
         ]
       },
       "5432b0b7-951e-4544-9cb3-f87328522d5d": {
-        "checked": "2026-11-30T10:16:09+00:00",
+        "checked": "2026-11-30T10:31:43+00:00",
         "gemeente": "opmeer",
         "type": "Auditcommissie",
         "date": "2026-12-15",
@@ -314143,8 +314232,8 @@
       }
     },
     "meetings_listed": {
-      "medemblik": "2026-11-30T10:01:05+00:00",
-      "opmeer": "2026-11-30T10:02:07+00:00"
+      "medemblik": "2026-11-30T10:30:56+00:00",
+      "opmeer": "2026-11-30T10:31:53+00:00"
     },
     "koop": {
       "medemblik": {
@@ -314711,7 +314800,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Gemeenteraad/2026/09-november/19:30": {
-        "checked": "2026-11-30T04:16:31+00:00",
+        "checked": "2026-11-30T10:31:40+00:00",
         "gemeente": "koggenland",
         "type": "Gemeenteraad",
         "date": "2026-11-09",
@@ -314784,7 +314873,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Beeldvormende-commissievergadering-Bestuur-en-Bedrijfsvoering/2026/07-december/19:30": {
-        "checked": "2026-11-30T10:01:55+00:00",
+        "checked": "2026-11-30T10:31:38+00:00",
         "gemeente": "koggenland",
         "type": "Beeldvormende commissievergadering Bestuur en Bedrijfsvoering",
         "date": "2026-12-07",
@@ -314809,7 +314898,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Gemeenteraad/2026/14-december/20:00": {
-        "checked": "2026-11-30T10:01:58+00:00",
+        "checked": "2026-11-30T10:31:39+00:00",
         "gemeente": "koggenland",
         "type": "Gemeenteraad",
         "date": "2026-12-14",
@@ -314818,7 +314907,7 @@
         "agenda": []
       },
       "/Vergaderingen/Beeldvormende-commissievergadering-Sociaal-Domein/2026/30-november/20:15": {
-        "checked": "2026-11-30T10:01:58+00:00",
+        "checked": "2026-11-30T10:31:40+00:00",
         "gemeente": "koggenland",
         "type": "Beeldvormende commissievergadering Sociaal Domein",
         "date": "2026-11-30",
@@ -314835,7 +314924,7 @@
       }
     },
     "go_listed": {
-      "koggenland": "2026-11-30T10:01:54+00:00"
+      "koggenland": "2026-11-30T10:31:37+00:00"
     }
   }
 }
