@@ -1,5 +1,181 @@
 {
   "items": {
+    "6a3142de36b6f516ed66b6914aa9a1b93628600238640efa37c649bcbe9ea55b": {
+      "title": "Ontslag commissielidmaatschap",
+      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/0cbfad7d-4e60-495a-92a7-4b1b674f6576",
+      "source": "Raadsportaal",
+      "gemeente": "medemblik",
+      "first_seen": "2026-12-01T14:46:26+00:00",
+      "updated": "2026-12-03T09:33:06+00:00",
+      "last_change": "2026-12-03T09:33:06+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "f0efcd14a83ed45ec377a8d0d48926002c859ee8de6af0b5e5e9fbb7b12051f1",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Ontslagbrief (Geanonimiseerd)"
+      ],
+      "bijlagen": [
+        {
+          "t": "Ontslagbrief (Geanonimiseerd)",
+          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/af5fbb96-346c-44a9-a65d-e131a0fc3f18"
+        }
+      ],
+      "content_checked": "2026-12-03T09:33:06+00:00",
+      "kw_sig": "5ae1c58d6943|f0efcd14a83ed45ec377a8d0d48926002c859ee8de6af0b5e5e9fbb7b12051f1|Ontslag commissielidmaatschap|Ingekomen stukken",
+      "report_pass": "2026-12-03T01:16:07+00:00",
+      "changes": [
+        {
+          "at": "2026-12-03T09:33:06+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "DOC-26-1270356",
+            "Z-26-642766"
+          ],
+          "removed": [
+            "Relatie met"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "a6ca76110e9afdad0b3f068eef0639f2e0d8c80f7b45a0119b4f8f1348683211": {
+      "title": "Agenda en stukken algemeen bestuur van 9 december 2026",
+      "url": "https://opmeer.bestuurlijkeinformatie.nl/Reports/Item/d6b5a725-0f35-477c-982d-670fc03c9d0c",
+      "source": "Raadsportaal",
+      "gemeente": "opmeer",
+      "first_seen": "2026-12-03T09:32:12+00:00",
+      "updated": "2026-12-03T09:32:12+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-03",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "a95b3199fbd3a551446d2bd6c4da5e6f5fd565c9b89b18255d5c641a514a194b",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Agenda en stukken AB van 9 december 2026_ online"
+      ],
+      "bijlagen": [
+        {
+          "t": "Agenda en stukken AB van 9 december 2026_ online",
+          "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/2e380d9c-34af-4f45-ab31-196664e0ed35"
+        }
+      ],
+      "content_checked": "2026-12-03T09:32:20+00:00",
+      "kw_sig": "5ae1c58d6943|a95b3199fbd3a551446d2bd6c4da5e6f5fd565c9b89b18255d5c641a514a194b|Agenda en stukken algemeen bestuur van 9 december 2026|Ingekomen stukken"
+    },
+    "2fd2ba4aedb7d80cb607ef9402d2b9a5e697d51a1ec5fa28cafd7176c9f86d98": {
+      "title": "Zorgen huisvesting huisartsenzorg Andijk",
+      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/70edd3f5-43d8-4b1a-8509-378d9eef714d",
+      "source": "Raadsportaal",
+      "gemeente": "medemblik",
+      "first_seen": "2026-12-03T09:31:26+00:00",
+      "updated": "2026-12-03T09:31:26+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "2264e3e39f44c918edd32080164e9c3a87eaca05a497b702ab4d2ec1aa289ac7",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Dorpsraad Andijk Zorgen huisvesting huisartsenzorg Andijk (Geanonimiseerd)"
+      ],
+      "bijlagen": [
+        {
+          "t": "Dorpsraad Andijk Zorgen huisvesting huisartsenzorg Andijk (Geanonimiseerd)",
+          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/156b896c-5837-426f-ae32-163ee7e2b511"
+        }
+      ],
+      "content_checked": "2026-12-03T09:32:23+00:00",
+      "kw_sig": "5ae1c58d6943|2264e3e39f44c918edd32080164e9c3a87eaca05a497b702ab4d2ec1aa289ac7|Zorgen huisvesting huisartsenzorg Andijk|Ingekomen stukken"
+    },
+    "e04cc180bbfb2f208fb5d1009a1e42664d8335865d9acacaccf35c8edae7113d": {
+      "title": "Artikel Toegankelijk Regio Dagblad West-Friesland",
+      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/5caf114c-30d6-404a-8f83-a150584f72b6",
+      "source": "Raadsportaal",
+      "gemeente": "medemblik",
+      "first_seen": "2026-12-03T09:31:26+00:00",
+      "updated": "2026-12-03T09:31:26+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-02",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "1efd96b5718360af2da0fb402f89817ddfbc1a25293d708c453b23c925d39634",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel Toegankelijk (Geanonimiseerd)"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel Toegankelijk (Geanonimiseerd)",
+          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/000bd933-9bc4-4591-838c-27f7e077d49d"
+        }
+      ],
+      "content_checked": "2026-12-03T09:32:26+00:00",
+      "kw_sig": "5ae1c58d6943|1efd96b5718360af2da0fb402f89817ddfbc1a25293d708c453b23c925d39634|Artikel Toegankelijk Regio Dagblad West-Friesland|Ingekomen stukken"
+    },
+    "bbfa1b27990babf52d61f4f0af2323fabbde6216d1ca8b4b2eb8b7397a4b591f": {
+      "title": "Ontslag commissielidmaatschap",
+      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/9a3b5dd0-0ef1-4fcf-b0de-ab4157b9bca0",
+      "source": "Raadsportaal",
+      "gemeente": "medemblik",
+      "first_seen": "2026-12-03T09:31:26+00:00",
+      "updated": "2026-12-03T09:31:26+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Ingekomen stukken",
+      "kind": "overzichtsitem",
+      "rapport": "Ingekomen stukken",
+      "last_seen": "2026-12-03",
+      "doc_date": "2026-12-01",
+      "doc_date_label": "datum ingekomen",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "f0efcd14a83ed45ec377a8d0d48926002c859ee8de6af0b5e5e9fbb7b12051f1",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Ontslagbrief (Geanonimiseerd)"
+      ],
+      "bijlagen": [
+        {
+          "t": "Ontslagbrief (Geanonimiseerd)",
+          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/af5fbb96-346c-44a9-a65d-e131a0fc3f18"
+        }
+      ],
+      "content_checked": "2026-12-03T09:32:30+00:00",
+      "kw_sig": "5ae1c58d6943|f0efcd14a83ed45ec377a8d0d48926002c859ee8de6af0b5e5e9fbb7b12051f1|Ontslag commissielidmaatschap|Ingekomen stukken"
+    },
     "2128e3da786cbc6ea60861b17bd8469d55df385aa5892e2382e7647f5f3be8dc": {
       "title": "Ledenbrief - Tweede nazending Najaars ALV_ Samenwerkingsagenda en moties_amendementen",
       "url": "https://opmeer.bestuurlijkeinformatie.nl/Reports/Item/cc814d67-eecc-4103-9db7-f9bcac11c367",
@@ -3184,7 +3360,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/7401f510-3f06-4a0e-9465-cbdc12fda896"
         }
       ],
-      "content_checked": "2026-12-03T03:19:33+00:00",
+      "content_checked": "2026-12-03T09:33:36+00:00",
       "kw_sig": "5ae1c58d6943|d3e56836e6d76770cab6864fff98181ec50a19e4b7ad9ca3c4afb60e91fc8ffe|Motie 52 van 2026 MORGEN! Heroverweging provinciaal beleid geelpoothoornaar en versterking regionale coördinatie|Moties en amendementen · Aangenomen · nog open",
       "report_pass": "2026-12-03T01:16:07+00:00",
       "changes": [
@@ -3235,7 +3411,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/7ba93412-2ca7-465c-bec3-122f4b150742"
         }
       ],
-      "content_checked": "2026-12-03T03:19:24+00:00",
+      "content_checked": "2026-12-03T09:33:33+00:00",
       "kw_sig": "5ae1c58d6943|ba4e6989ffcbcbfeceaf0185e2a870b742683a61bc8f420739d9417d651e0a71|Motie 48 van 2026 VVD Locatieonderzoek 2e sporthal Wognum|Moties en amendementen · Aangenomen · nog open",
       "report_pass": "2026-12-03T01:16:07+00:00",
       "changes": [
@@ -3286,7 +3462,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/93c7ea8e-f8cf-4c05-8342-d57282b52d37"
         }
       ],
-      "content_checked": "2026-12-03T03:19:22+00:00",
+      "content_checked": "2026-12-03T09:33:31+00:00",
       "kw_sig": "5ae1c58d6943|0d8c5943b08d943de32d754344dd61d4b85df5aa17c972b22fd2b4e723dd5164|Motie 49 van 2026 MORGEN! Zijn nieuwe zonneparken onnodig?|Moties en amendementen · Verworpen · afgedaan",
       "report_pass": "2026-12-03T01:16:07+00:00",
       "changes": [
@@ -3337,7 +3513,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/ec6cd94a-f56f-46ed-ab25-df8964522ce8"
         }
       ],
-      "content_checked": "2026-12-03T03:19:18+00:00",
+      "content_checked": "2026-12-03T09:33:22+00:00",
       "kw_sig": "5ae1c58d6943|647c619fe904f91bc8e9c3ff637b51a6305c5b2a457a4f23d2780a696170649c|Motie 51 van 2026 D66 Handjes in de Klei|Moties en amendementen · Aangenomen · nog open",
       "report_pass": "2026-12-03T01:16:07+00:00",
       "changes": [
@@ -6338,7 +6514,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/397f8f68-985e-472d-bbcb-4de73e0f3764"
         }
       ],
-      "content_checked": "2026-12-03T03:19:34+00:00",
+      "content_checked": "2026-12-03T09:33:37+00:00",
       "kw_sig": "5ae1c58d6943|782254e73a99a523806918b5843dd8a5ade49e9341bd7713f6c7e97f3ede43ae|Motie 53 van 2026 GemeenteBelangen Geen opvanglocatie voor asielzoekers op bedrijventerrein Zevenhuis bij Zwaagdijk-West|Moties en amendementen · Ingetrokken · afgedaan",
       "kw_hits": [
         "asielopvang"
@@ -6381,7 +6557,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/b600e1e5-7269-44aa-b9ed-c5b4261ad4ea"
         }
       ],
-      "content_checked": "2026-12-03T03:19:19+00:00",
+      "content_checked": "2026-12-03T09:33:24+00:00",
       "kw_sig": "5ae1c58d6943|4412873a43d1e0fd4dbf0aa377083bdcf397edd18ca02c6ce07ec169034fcc0a|Motie 50 van 2026 MORGEN! Informatievoorziening uitvoering plan van aanpak jeugdzorg|Moties en amendementen · Ingetrokken · afgedaan",
       "report_pass": "2026-12-03T01:16:07+00:00"
     },
@@ -6418,7 +6594,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/8f1eb5a5-a5c1-4bab-a400-aa748791d605"
         }
       ],
-      "content_checked": "2026-12-03T03:19:21+00:00",
+      "content_checked": "2026-12-03T09:33:26+00:00",
       "kw_sig": "5ae1c58d6943|9620a93cc16319a51c81080ed3191c6599d9377502d3c7e3d2b8ea3a83b2ecf9|Motie 47 van 2026 D66 Locatieonderzoek 2e sporthal Wognum en vervanging sporthal De Dars Wervershoof|Moties en amendementen · Ingetrokken · afgedaan",
       "report_pass": "2026-12-03T01:16:07+00:00"
     },
@@ -6500,41 +6676,8 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/45403584-b495-443e-b44d-6f204df317de"
         }
       ],
-      "content_checked": "2026-12-03T03:18:38+00:00",
+      "content_checked": "2026-12-03T09:33:11+00:00",
       "kw_sig": "5ae1c58d6943|08dd0685d368d7290f7708b5c3d3fd299479d1b799cf184a0ec96c3700d6851d|Motie 46 van 2026 CDA Verkeersveiligheid boven cameratoezicht|Moties en amendementen · Ingetrokken · afgedaan",
-      "report_pass": "2026-12-03T01:16:07+00:00"
-    },
-    "6a3142de36b6f516ed66b6914aa9a1b93628600238640efa37c649bcbe9ea55b": {
-      "title": "Ontslag commissielidmaatschap",
-      "url": "https://medemblik.bestuurlijkeinformatie.nl/Reports/Item/0cbfad7d-4e60-495a-92a7-4b1b674f6576",
-      "source": "Raadsportaal",
-      "gemeente": "medemblik",
-      "first_seen": "2026-12-01T14:46:26+00:00",
-      "updated": "2026-12-01T14:46:26+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Ingekomen stukken",
-      "kind": "overzichtsitem",
-      "rapport": "Ingekomen stukken",
-      "last_seen": "2026-12-03",
-      "doc_date": "2026-12-01",
-      "doc_date_label": "datum ingekomen",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "8aec5542b7ff917cbbaaf17b95cdb85bc5967a66d2c63301c5eee6d7b41ab3bc",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Ontslagbrief (Geanonimiseerd)"
-      ],
-      "bijlagen": [
-        {
-          "t": "Ontslagbrief (Geanonimiseerd)",
-          "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/af5fbb96-346c-44a9-a65d-e131a0fc3f18"
-        }
-      ],
-      "content_checked": "2026-12-03T03:18:35+00:00",
-      "kw_sig": "5ae1c58d6943|8aec5542b7ff917cbbaaf17b95cdb85bc5967a66d2c63301c5eee6d7b41ab3bc|Ontslag commissielidmaatschap|Ingekomen stukken",
       "report_pass": "2026-12-03T01:16:07+00:00"
     },
     "5899881c5744c0838e7ed52453abe097bf64e298d724d2896fab8016c883b819": {
@@ -6564,7 +6707,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek",
       "missing_count": 0,
       "text_hash": "62bbcc53cf86f114915c576791535ea9f8ea4cd941afd7c861955b6a1e9f2f22",
-      "content_checked": "2026-12-03T03:18:01+00:00",
+      "content_checked": "2026-12-03T09:32:58+00:00",
       "kw_sig": "5ae1c58d6943|62bbcc53cf86f114915c576791535ea9f8ea4cd941afd7c861955b6a1e9f2f22|01 Spreektekst|Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek"
     },
     "dfd96279e4932b9922e9051709c4c43f117e9b8dc2d8ddb54339665835031e3a": {
@@ -6594,7 +6737,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek",
       "missing_count": 0,
       "text_hash": "d93210670be5bf1ee5a2f290de0ac0081a90baae76a4be2f15b24fb1ae2e6ddd",
-      "content_checked": "2026-12-03T03:18:02+00:00",
+      "content_checked": "2026-12-03T09:33:00+00:00",
       "kw_sig": "5ae1c58d6943|d93210670be5bf1ee5a2f290de0ac0081a90baae76a4be2f15b24fb1ae2e6ddd|02 Bijlage principeverzoek vergroten bouwvlak Liederik 1 Zwaagdijk-Oost|Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek"
     },
     "d3def516ebcf7a38e1f6e21b121f4a3db9851b5f350a3af4fef6a971f93775f6": {
@@ -6624,7 +6767,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek",
       "missing_count": 0,
       "text_hash": "b90c7563500250349d5b36ba343a8bd03ded3b5e35233f377e87abf23f4bc0f3",
-      "content_checked": "2026-12-03T03:18:04+00:00",
+      "content_checked": "2026-12-03T09:33:02+00:00",
       "kw_sig": "5ae1c58d6943|b90c7563500250349d5b36ba343a8bd03ded3b5e35233f377e87abf23f4bc0f3|03 Bijlage regeling voor bedrijven met bedrijfsbebouwing boven 4 hectare_|Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek"
     },
     "ae200ac46217f05a1b4ae8c7317ed6bb2dbe2bca02d94ed199ce110fe8e4d829": {
@@ -6654,7 +6797,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek",
       "missing_count": 0,
       "text_hash": "093b1c71f04dc66b5c6aed7c1842cdd00a3d114afb9934e6e391b348b41c11bc",
-      "content_checked": "2026-12-03T03:18:05+00:00",
+      "content_checked": "2026-12-03T09:33:03+00:00",
       "kw_sig": "5ae1c58d6943|093b1c71f04dc66b5c6aed7c1842cdd00a3d114afb9934e6e391b348b41c11bc|04 Bijlage amendement CDA Medewerking verlenen aan uitbreiding Liederik 1 Zwaagdijk-Oost|Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek"
     },
     "8b38812d368a30b25e94d466b18ef08363a403bdb078f8c7e1e880554dbd55cb": {
@@ -6684,7 +6827,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek",
       "missing_count": 0,
       "text_hash": "80d533b2857edb9110e4a5523822868eff8fa9f4172fd09b0bbc9eeca10eedb5",
-      "content_checked": "2026-12-03T03:18:07+00:00",
+      "content_checked": "2026-12-03T09:33:05+00:00",
       "kw_sig": "5ae1c58d6943|80d533b2857edb9110e4a5523822868eff8fa9f4172fd09b0bbc9eeca10eedb5|05 Bijlage raadsvoorstel Principeverzoek vergroten bouwvlak Liederik 1 Zwaagdijk-Oost_|Raadscommissie donderdag 3 december 2026 · agendapunt 0 Rondetafelgesprek"
     },
     "32aae41a3d2830ecc4b37bc62a5a7d927232f72e25cfff864f704a8306d39806": {
@@ -9300,7 +9443,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/6842fbfc-dad1-41b5-99e2-556f2c36cd98"
         }
       ],
-      "content_checked": "2026-12-03T03:19:51+00:00",
+      "content_checked": "2026-12-03T09:33:41+00:00",
       "kw_sig": "5ae1c58d6943|0839ca1cf39f922f1d5e7b2220f55ca55d1d82ef5ea07f92b833adeb1e78743a|Bibliotheek Breestraat|Ingekomen stukken",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -9378,7 +9521,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/3bb4251b-b242-4add-9140-2a4ebf7b2442"
         }
       ],
-      "content_checked": "2026-12-03T03:19:36+00:00",
+      "content_checked": "2026-12-03T09:33:38+00:00",
       "kw_sig": "5ae1c58d6943|1e88eb291768d3b78bdd7fe4ef7c0a322de51faafc8639c75f7b3c576191f7fb|Actieplan Woningbouwversnelling|Informatienota's",
       "report_pass": "2026-12-03T01:16:07+00:00"
     },
@@ -10303,7 +10446,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/94b94a9f-753b-46ca-863d-a1b2fb70cf88"
         }
       ],
-      "content_checked": "2026-12-03T03:19:54+00:00",
+      "content_checked": "2026-12-03T09:33:59+00:00",
       "kw_sig": "5ae1c58d6943|d17494c6dd1e92255db2999d89ecfd83d6da30c7eeb16ff38c6f4619f2c7a811|Raadsinformatiebrief over Toewijzingsbeleid gemeentelijk woningbedrijf|Raadsinformatiebrieven",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -10342,7 +10485,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/ad22b2d2-e42d-454c-b424-dae6b4932855"
         }
       ],
-      "content_checked": "2026-12-03T03:19:57+00:00",
+      "content_checked": "2026-12-03T09:34:05+00:00",
       "kw_sig": "5ae1c58d6943|2c8a8e943e84604e82eaf08e1b5ba53dcad632b80e9345bb6f121db2453f7c34|Raadsinformatiebrief over Programma Vitale Logies Westfriesland|Raadsinformatiebrieven",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -10381,7 +10524,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/b563cbeb-b42a-41c1-ba88-f4de4954c665"
         }
       ],
-      "content_checked": "2026-12-03T03:19:59+00:00",
+      "content_checked": "2026-12-03T09:34:09+00:00",
       "kw_sig": "5ae1c58d6943|95144732bafcc1a0486fa17861740d80e7caa441b19e566944ed136c73729cfc|Raadsinformatiebrief over Voortgang verduurzaming gemeentehuis Opmeer|Raadsinformatiebrieven",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -10478,7 +10621,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/dfb3cef5-7d7d-44eb-b96e-cda95583edba"
         }
       ],
-      "content_checked": "2026-12-03T03:20:02+00:00",
+      "content_checked": "2026-12-03T09:34:18+00:00",
       "kw_sig": "5ae1c58d6943|47033fbed3771113678862bd33b87a9610aa2df54b2e23893520eb43400e3e10|Vrijwillige schuldhulp: een warm hart met impact - ook in uw gemeente|Ingekomen stukken",
       "report_pass": "2026-12-03T01:16:07+00:00"
     },
@@ -10509,7 +10652,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030 (pfh. M. Pijl)",
       "missing_count": 0,
       "text_hash": "0d830a74f08cb2923c40fc946903ebc88bbfa9cf018d690af60e458878d42988",
-      "content_checked": "2026-12-03T03:19:37+00:00",
+      "content_checked": "2026-12-03T09:33:39+00:00",
       "kw_sig": "5ae1c58d6943|0d830a74f08cb2923c40fc946903ebc88bbfa9cf018d690af60e458878d42988|04 Commissievragen FvD raadscie. 3-12 agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030|Raadscommissie donderdag 3 december 2026 · agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030 (pfh. M. Pijl)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/d8dbbbe2-b5e1-411c-841"
     },
@@ -10740,7 +10883,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 8.1 Vaststelling Omgevingsvisie (pfh. M. Hoogewerf)",
       "missing_count": 0,
       "text_hash": "c3fe615b40262cf4f354602cd184bc0c96ac5b8bd2137d22f3b24bf98284d716",
-      "content_checked": "2026-12-03T03:18:49+00:00",
+      "content_checked": "2026-12-03T09:33:16+00:00",
       "kw_sig": "5ae1c58d6943|c3fe615b40262cf4f354602cd184bc0c96ac5b8bd2137d22f3b24bf98284d716|06 Commissievragen CDA raadscie. 3-12 agenapunt 8.1 Vaststelling Omgevingsvisie|Raadscommissie donderdag 3 december 2026 · agendapunt 8.1 Vaststelling Omgevingsvisie (pfh. M. Hoogewerf)",
       "kw_hits": [
         "380 kV"
@@ -10788,7 +10931,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 8.1 Vaststelling Omgevingsvisie (pfh. M. Hoogewerf)",
       "missing_count": 0,
       "text_hash": "4c7be58ca492a9d5a4ac4c2706cc3aef915e076590e6ddcf5f6832f5ed12bb49",
-      "content_checked": "2026-12-03T03:18:50+00:00",
+      "content_checked": "2026-12-03T09:33:19+00:00",
       "kw_sig": "5ae1c58d6943|4c7be58ca492a9d5a4ac4c2706cc3aef915e076590e6ddcf5f6832f5ed12bb49|07 Commissievragen FvD raadscie. 3-12 agendapunt 8.1 Vaststelling Omgevingsvisie|Raadscommissie donderdag 3 december 2026 · agendapunt 8.1 Vaststelling Omgevingsvisie (pfh. M. Hoogewerf)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/083ebc58-7f30-45ac-a93"
     },
@@ -10819,7 +10962,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 8.2 Wensen en bedenkingen Ontwikkelperspectief (pfh. B. de Wit)",
       "missing_count": 0,
       "text_hash": "58de2b942a176873e0e3cdf5338696dfe7729e82f4bd0cdc8bbb62385db74e89",
-      "content_checked": "2026-12-03T03:18:50+00:00",
+      "content_checked": "2026-12-03T09:33:19+00:00",
       "kw_sig": "5ae1c58d6943|58de2b942a176873e0e3cdf5338696dfe7729e82f4bd0cdc8bbb62385db74e89|04 Commissievragen Hart voor Medemblik raadscie. 3-12 agendapunt 8.2 Wensen en bedenkingen Ontwikkelperspectief|Raadscommissie donderdag 3 december 2026 · agendapunt 8.2 Wensen en bedenkingen Ontwikkelperspectief (pfh. B. de Wit)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/02a16eb8-f139-49b6-9d1"
     },
@@ -10850,7 +10993,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 10.2 Marktverordening gemeente Medemblik 2026 (pfh. M. Pijl)",
       "missing_count": 0,
       "text_hash": "2da368c59fbaa2d9ab251404a156a99b463003c6160999f97b691fce43262234",
-      "content_checked": "2026-12-03T03:18:52+00:00",
+      "content_checked": "2026-12-03T09:33:20+00:00",
       "kw_sig": "5ae1c58d6943|2da368c59fbaa2d9ab251404a156a99b463003c6160999f97b691fce43262234|07 Commissievragen Hart voor Medemblik raadscie. 3-12 agendapunt 10.2 Marktverordening gemeente Medemblik 2026|Raadscommissie donderdag 3 december 2026 · agendapunt 10.2 Marktverordening gemeente Medemblik 2026 (pfh. M. Pijl)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/ed1a0d02-12b4-4d41-83a"
     },
@@ -13994,7 +14137,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-03T03:18:51+00:00",
+      "content_checked": "2026-12-03T09:33:20+00:00",
       "kw_sig": "5ae1c58d6943|0de4927b11307b3db7a5ff8b17c8b732f23cc18930ce9976030862709b4867e4|Vragen over de bibliotheek van de fractie KERN8 zo spoedig mogelijk beantwoorden.|Toezeggingen · KERN8 · nog open",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -16920,7 +17063,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/9d0f92a4-101e-4685-9eb8-37d05f7428c1"
         }
       ],
-      "content_checked": "2026-12-03T03:19:52+00:00",
+      "content_checked": "2026-12-03T09:33:43+00:00",
       "kw_sig": "5ae1c58d6943|0cfe4b5b3fccf15107b29b2a1f05629c452b9431055ac3a868958ff4ab9b54a4|Nieuwsbrief Muziek Opmeer, december 2026|Ingekomen stukken",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -28791,7 +28934,7 @@
       "excerpt": "Gemeenteraad 14 december 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
       "missing_count": 0,
       "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-03T03:19:37+00:00",
+      "content_checked": "2026-12-03T09:33:39+00:00",
       "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.E Gem. Gulpen-Wittem - Motie Een aanval op één is een aanval op allen|Gemeenteraad 14 december 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
       "changes": [
         {
@@ -41026,7 +41169,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030 (pfh. M. Pijl)",
       "missing_count": 0,
       "text_hash": "2e808d97ae05edbe0443bfe4bf8baa8fee498a66783e22ba7ad0fe291182c9ec",
-      "content_checked": "2026-12-03T03:17:40+00:00",
+      "content_checked": "2026-12-03T09:32:31+00:00",
       "kw_sig": "5ae1c58d6943|2e808d97ae05edbe0443bfe4bf8baa8fee498a66783e22ba7ad0fe291182c9ec|Commissievragen Morgen! raadscie. 3-12 agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030|Raadscommissie donderdag 3 december 2026 · agendapunt 10.1 Startnotitie Integraal Veiligheidsplan 2027-2030 (pfh. M. Pijl)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/eeefee7d-db39-491b-b6d"
     },
@@ -41057,7 +41200,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 10.2 Marktverordening gemeente Medemblik 2026 (pfh. M. Pijl)",
       "missing_count": 0,
       "text_hash": "03183ea988fe897a4053c57a7c2b235ed41c28a957a09965af5e4bda22d92a10",
-      "content_checked": "2026-12-03T03:17:41+00:00",
+      "content_checked": "2026-12-03T09:32:35+00:00",
       "kw_sig": "5ae1c58d6943|03183ea988fe897a4053c57a7c2b235ed41c28a957a09965af5e4bda22d92a10|06 Commissievragen Morgen! raadscie. 3-12 agendapunt Marktverordening gemeente Medemblik 2026|Raadscommissie donderdag 3 december 2026 · agendapunt 10.2 Marktverordening gemeente Medemblik 2026 (pfh. M. Pijl)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/672c38ab-a95a-4a8a-83a"
     },
@@ -41101,7 +41244,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/cd7bf5cf-0b2e-4c1a-bc43-6c5bc24c047c"
         }
       ],
-      "content_checked": "2026-12-03T03:17:58+00:00",
+      "content_checked": "2026-12-03T09:32:56+00:00",
       "kw_sig": "5ae1c58d6943|4358c12071e7b3e90f9709b627070ad6ee7a8019eee31d2624e58f179e8f7f64|Raadsinformatiebrief Energiebesparingsakkoord 2027-2030|Raadsinformatiebrieven",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -41134,7 +41277,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/7a2a7fbc-d549-4e9f-8bc7-6c63906c097c"
         }
       ],
-      "content_checked": "2026-12-03T03:17:47+00:00",
+      "content_checked": "2026-12-03T09:32:38+00:00",
       "kw_sig": "5ae1c58d6943|5648e05bd9e6d5c77f355d3ecb0944e1d174af1e49f70e0abf60387aca97ab9c|VNG Ledenbrief - Controleer begrenzing stedelijke ecosystemen en ondersteuning gemeenten|Ingekomen stukken",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -41167,7 +41310,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/24b86a8e-7f46-45c9-8b8d-ba6ff5117eeb"
         }
       ],
-      "content_checked": "2026-12-03T03:17:50+00:00",
+      "content_checked": "2026-12-03T09:32:47+00:00",
       "kw_sig": "5ae1c58d6943|acba6fa0968ca09676950a97cf414a5eee30a0edd0df932e290efbaf2cf55c95|Arbeidsmigratie heeft een gezicht: tien werkgevers en werknemers aan het woord|Ingekomen stukken",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -41200,7 +41343,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/f5b9642a-07db-40b8-a28f-7edef9a4f36c"
         }
       ],
-      "content_checked": "2026-12-03T03:17:54+00:00",
+      "content_checked": "2026-12-03T09:32:50+00:00",
       "kw_sig": "5ae1c58d6943|21f49aaa8901ead5c85830d498df452d5e5f8195d7dfd65179d94f34266a716b|Kwartaalrapportage Q3 2026 HVC|Ingekomen stukken",
       "report_pass": "2026-12-03T01:17:37+00:00"
     },
@@ -47651,7 +47794,7 @@
       "excerpt": "Themabijeenkomst donderdag 19 november 2026 · vergaderdocumenten",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Programma-presentatie raad Medemblik 2026-11-19 evenementen.pdf\"; filename*=UTF-8''Programma-presentatie%20raad%20Medemblik%202026-11-19%20evenementen.pdf|c2753e0c36497d9c0c4739e6a98d81f1e1d06237b5e29ef746ebe168b0ae6cdd",
-      "content_checked": "2026-12-03T03:18:49+00:00",
+      "content_checked": "2026-12-03T09:33:18+00:00",
       "kw_sig": "5ae1c58d6943||Presentatie themabijeenkomst evenementenbeleid|Themabijeenkomst donderdag 19 november 2026 · vergaderdocumenten"
     },
     "3126c1e74975c7a7d83bbdf4701f01a862b58dd6bbdf36c42bb850a92587c8d2": {
@@ -68135,7 +68278,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "10267b39fa498f43767049858f9fb5b1ad168cfb690ace3a89f80ff5c7f97836",
-      "content_checked": "2026-12-03T03:17:52+00:00",
+      "content_checked": "2026-12-03T09:32:47+00:00",
       "kw_sig": "5ae1c58d6943|10267b39fa498f43767049858f9fb5b1ad168cfb690ace3a89f80ff5c7f97836|00 DOC-26-1250947 - Raadsvoorstel Wijzigen en intrekken notities over verbonden partijengemeenschappelijke regelingen|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "97b1e7757320281dba2140a5ab49596d02539cf6868453b07b5a6db07440165c": {
@@ -68170,7 +68313,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "53c8f39c0e699308136aef496c5dcf07a708f594a1b873fdbb0beba362ade81b",
-      "content_checked": "2026-12-03T03:18:00+00:00",
+      "content_checked": "2026-12-03T09:32:57+00:00",
       "kw_sig": "5ae1c58d6943|53c8f39c0e699308136aef496c5dcf07a708f594a1b873fdbb0beba362ade81b|01 Gewijzigde nota 'Verbonden partijen'|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "3bb34a16e47fcf3d9cd28f3ef8fdc860d23c85b9def09b1df6eb9a2c2a455e68": {
@@ -68205,7 +68348,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "aa7d8995ad4b9197d80ad3ce64c854b9c265d293225c0a541ab33bfca76b101a",
-      "content_checked": "2026-12-03T03:18:03+00:00",
+      "content_checked": "2026-12-03T09:33:01+00:00",
       "kw_sig": "5ae1c58d6943|aa7d8995ad4b9197d80ad3ce64c854b9c265d293225c0a541ab33bfca76b101a|02 Gewijzigde notitie 'Toezicht houden op verbonden partijen (inrichten governance)'|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "02a8f943a842e680efb1b53c2c3630914a16c1ee245fa6a44939317b4c791e16": {
@@ -68240,7 +68383,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6436b7d6142ccbb7ae204fab73480c112b98f4f6234e90f5090233b4005d884e",
-      "content_checked": "2026-12-03T03:18:39+00:00",
+      "content_checked": "2026-12-03T09:33:12+00:00",
       "kw_sig": "5ae1c58d6943|6436b7d6142ccbb7ae204fab73480c112b98f4f6234e90f5090233b4005d884e|04 Was-wordt lijst op hoofdlijnen nota Verbonden partijen|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "1de4671e0028801ed80c4efc44bce5540f61e0d9f9c9a7aed916e398062bc732": {
@@ -68275,7 +68418,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ad788b6dd11358bed551b4be7a6460fa5fcd23b3489683a2a0c1a099e63e239d",
-      "content_checked": "2026-12-03T03:18:39+00:00",
+      "content_checked": "2026-12-03T09:33:12+00:00",
       "kw_sig": "5ae1c58d6943|ad788b6dd11358bed551b4be7a6460fa5fcd23b3489683a2a0c1a099e63e239d|05 Was-wordt lijst op hoofdlijnen notitie 'Toezicht houden op verbonden partijen (inrichten governance)'|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "9c4569d28616fdec07f5ee6f645fbb5e4e8a1763561562197643b6a3d1db804f": {
@@ -68310,7 +68453,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6286894d8c13f063c1b3b4e6ae376e92ab0a8e8992893635699d2c8ef9a4376f",
-      "content_checked": "2026-12-03T03:18:40+00:00",
+      "content_checked": "2026-12-03T09:33:13+00:00",
       "kw_sig": "5ae1c58d6943|6286894d8c13f063c1b3b4e6ae376e92ab0a8e8992893635699d2c8ef9a4376f|06 Stroomschema P&C cyclus jaarstukken GR-en|Raadscommissie donderdag 3 december 2026 · agendapunt Wijzigen en intrekken notities verbonden partijen (pfh. M. Pijl) · ook in 1 andere vergadering(en)"
     },
     "757570c08dcc04c39809b2fc3bc65578e5de4556ac8da3d7303145208f190d43": {
@@ -68345,7 +68488,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 4 Vaststellen notulen raadscommissie 29 oktober 2026 · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "210416ea039b205ce4fa7974bb4304e9527300c6eebb6de03b7706b9e95ea4c1",
-      "content_checked": "2026-12-03T03:18:44+00:00",
+      "content_checked": "2026-12-03T09:33:14+00:00",
       "kw_sig": "5ae1c58d6943|210416ea039b205ce4fa7974bb4304e9527300c6eebb6de03b7706b9e95ea4c1|Concept-notulen raadscommissie 29 oktober 2026|Raadscommissie donderdag 3 december 2026 · agendapunt 4 Vaststellen notulen raadscommissie 29 oktober 2026 · ook in 1 andere vergadering(en)"
     },
     "f441654e5abb1f505eddf7e994bdd91995f4c48a687ccdb6f84699aba3ba6822": {
@@ -68375,7 +68518,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 5 Toezeggingen-, motie- en categorie 3 brievenlijst",
       "missing_count": 0,
       "text_hash": "47a37a5e1bfa3ac5d0c59feedc484890254c2aa279dca06db4e47e126ef3fe16",
-      "content_checked": "2026-12-03T03:18:45+00:00",
+      "content_checked": "2026-12-03T09:33:14+00:00",
       "kw_sig": "5ae1c58d6943|47a37a5e1bfa3ac5d0c59feedc484890254c2aa279dca06db4e47e126ef3fe16|Commissievragen GemeenteBelangen UIT raadscie. 29-10 agendapunt 5 Toezeggingen-, motie- en categorie 3 brievenlijst|Raadscommissie donderdag 3 december 2026 · agendapunt 5 Toezeggingen-, motie- en categorie 3 brievenlijst",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/2d98fe52-b7fb-475e-a81"
     },
@@ -68406,7 +68549,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 7 Actieve informatie van het college",
       "missing_count": 0,
       "text_hash": "e3d74f1c2da18df6565b3d4e8a9a789c5a2e40822e627a9591e7bbd0b62572b0",
-      "content_checked": "2026-12-03T03:18:47+00:00",
+      "content_checked": "2026-12-03T09:33:15+00:00",
       "kw_sig": "5ae1c58d6943|e3d74f1c2da18df6565b3d4e8a9a789c5a2e40822e627a9591e7bbd0b62572b0|Commissievragen Hart voor Medemblik UIT raadscie. 29-10 agendapunt 7 Actieve informatie van het college|Raadscommissie donderdag 3 december 2026 · agendapunt 7 Actieve informatie van het college",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/90789e67-0431-42bb-acd"
     },
@@ -85998,7 +86141,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt Benoeming lid Raad van Toezicht van Stichting Openbaar Onderwijs Present (pfh. G. Gringhuis) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "214da6e84f1a32d84665cde642dda482f181b9bbdd748ced5b29b8bdd4047f7c",
-      "content_checked": "2026-12-03T03:18:48+00:00",
+      "content_checked": "2026-12-03T09:33:16+00:00",
       "kw_sig": "5ae1c58d6943|214da6e84f1a32d84665cde642dda482f181b9bbdd748ced5b29b8bdd4047f7c|00 DOC-26-1255586 - Raadsvoorstel Benoeming lid raad van toezicht Stichting Present|Raadscommissie donderdag 3 december 2026 · agendapunt Benoeming lid Raad van Toezicht van Stichting Openbaar Onderwijs Present (pfh. G. Gringhuis) · ook in 1 andere vergadering(en)"
     },
     "3ac1976da5c73ab118a736d25275cf5b3d87e4252d59f6658e46d51bb002d620": {
@@ -225839,79 +225982,79 @@
   "status": {
     "medemblik": {
       "Nieuws": {
-        "checked": "2026-12-03T09:16:22+00:00",
+        "checked": "2026-12-03T09:31:33+00:00",
         "ok": true,
         "count": 9,
         "note": "Alleen de eerste nieuwspagina (de 12 nieuwste berichten)."
       },
       "Collegebesluiten": {
-        "checked": "2026-12-03T09:16:22+00:00",
+        "checked": "2026-12-03T09:31:34+00:00",
         "ok": true,
         "count": 0,
         "note": "Alleen de besluiten op de huidige pagina; het archief met oudere besluiten niet."
       },
       "Openbare informatie": {
-        "checked": "2026-12-03T09:16:23+00:00",
+        "checked": "2026-12-03T09:31:35+00:00",
         "ok": true,
         "count": 4,
         "note": "Alleen de links op deze pagina."
       },
       "Raadsportaal": {
-        "checked": "2026-12-03T09:16:24+00:00",
+        "checked": "2026-12-03T09:31:36+00:00",
         "ok": true,
         "count": 30,
         "note": "Startpagina van het raadsportaal (vergaderingen en de nieuwste overzichtsitems)."
       },
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T09:15:36+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "ok": true,
         "count": 168,
         "new": 0,
         "note": "Laatste 30 dagen: 168 van 168 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T09:15:54+00:00",
+        "checked": "2026-12-03T09:31:18+00:00",
         "ok": false,
-        "count": 9,
+        "count": 8,
         "new": 0,
-        "error": "Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
-        "note": "9 van 17 vergaderingen in venster bijgewerkt; 462 documenten bekend. Dekking: vergaderingen van 2026-10-04 t/m 2027-01-17 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
+        "error": "Informatiebijeenkomst 2026-12-10: 403 Client Error: Forbidden for url: https://medemblik.bestu; Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
+        "note": "8 van 17 vergaderingen in venster bijgewerkt; 462 documenten bekend. Dekking: vergaderingen van 2026-10-04 t/m 2027-01-17 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-03T09:16:20+00:00",
+        "checked": "2026-12-03T09:31:32+00:00",
         "ok": true,
         "count": 301,
-        "new": 0,
+        "new": 3,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Informatienota's 2148, Ingekomen stukken 3192, Jaarplannen en jaarverslagen 1, Moties en amendementen 421, Raadsvragen 1418, Rekenkamer 54, Toezeggingen 340). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "In de media": {
-        "checked": "2026-12-03T09:16:24+00:00",
+        "checked": "2026-12-03T09:31:36+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-03T09:18:40+00:00",
+        "checked": "2026-12-03T09:34:18+00:00",
         "ok": false,
-        "count": 31,
-        "errors": 2,
-        "note": "31 documenten gecontroleerd (10 pdf), 2543 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "count": 40,
+        "errors": 9,
+        "note": "40 documenten gecontroleerd (13 pdf), 2547 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Meldingen": {
-        "checked": "2026-12-03T09:18:40+00:00",
+        "checked": "2026-12-03T09:34:19+00:00",
         "ok": true,
-        "note": "Pushmeldingen actief (ntfy); deze run 0 bericht(en). Dagelijkse samenvatting actief, elke dag vanaf 07:00 (laatste: 2026-12-03).",
+        "note": "Pushmeldingen actief (ntfy); deze run 1 bericht(en). Dagelijkse samenvatting actief, elke dag vanaf 07:00 (laatste: 2026-12-03).",
         "error": null
       },
       "Trefwoorden": {
-        "checked": "2026-12-03T09:18:40+00:00",
+        "checked": "2026-12-03T09:34:18+00:00",
         "ok": true,
-        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
+        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 5 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-03T09:17:26+00:00",
+        "checked": "2026-12-03T09:32:19+00:00",
         "ok": true,
         "count": 3,
         "note": "3 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
@@ -225927,21 +226070,21 @@
     },
     "koggenland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T09:16:26+00:00",
+        "checked": "2026-12-03T09:31:37+00:00",
         "ok": true,
         "count": 81,
         "new": 0,
         "note": "Laatste 30 dagen: 81 van 81 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-03T09:16:27+00:00",
+        "checked": "2026-12-03T09:31:45+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "Collegebesluiten": {
-        "checked": "2026-12-03T09:16:28+00:00",
+        "checked": "2026-12-03T09:31:45+00:00",
         "ok": true,
         "count": 262,
         "new": 0,
@@ -225949,35 +226092,35 @@
         "error": null
       },
       "Woo-verzoeken": {
-        "checked": "2026-12-03T09:16:28+00:00",
+        "checked": "2026-12-03T09:31:46+00:00",
         "ok": true,
         "count": 16,
         "note": "Alleen de links op de overzichtspagina Woo-verzoeken."
       },
       "In de media": {
-        "checked": "2026-12-03T09:16:28+00:00",
+        "checked": "2026-12-03T09:31:46+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T09:16:26+00:00",
+        "checked": "2026-12-03T09:31:44+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "new": 0,
         "error": null,
-        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 0 vergaderpagina's bijgewerkt, 10 vergaderingen tussen 2026-10-04 en 2027-01-17, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 2 vergaderpagina's bijgewerkt, 10 vergaderingen tussen 2026-10-04 en 2027-01-17, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       }
     },
     "opmeer": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "ok": true,
         "count": 47,
         "new": 0,
         "note": "Laatste 30 dagen: 47 van 47 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-03T09:16:45+00:00",
+        "checked": "2026-12-03T09:32:08+00:00",
         "ok": false,
         "count": 8,
         "new": 0,
@@ -225985,22 +226128,22 @@
         "note": "8 van 9 vergaderingen in venster bijgewerkt; 169 documenten bekend. Dekking: vergaderingen van 2026-10-04 t/m 2027-01-17 (Besluitvormende raadsvergadering, Oordeelsvormende raadsvergadering, Beeldvormende bijeenkomst, Auditcommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-03T09:17:05+00:00",
+        "checked": "2026-12-03T09:32:18+00:00",
         "ok": true,
         "count": 402,
-        "new": 0,
+        "new": 1,
         "error": null,
-        "note": "Overzichten van het raadsportaal (totaal in het portaal: Amendementen 76, Belangrijke documenten 13, Besluitenlijsten burgemeester 3, Besluitenlijsten college 320, Ingekomen stukken 1213, Moties 88, Politieke vragen 74, Raadsinformatiebrieven 603, Thema's 25, Toezeggingen 96, Verslagen auditcommissie 2023-2025 11). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Amendementen 76, Belangrijke documenten 13, Besluitenlijsten burgemeester 3, Besluitenlijsten college 320, Ingekomen stukken 1214, Moties 88, Politieke vragen 74, Raadsinformatiebrieven 603, Thema's 25, Toezeggingen 96, Verslagen auditcommissie 2023-2025 11). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-03T09:17:06+00:00",
+        "checked": "2026-12-03T09:32:19+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-03T09:17:06+00:00",
+        "checked": "2026-12-03T09:32:19+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -323668,7 +323811,7 @@
   "state": {
     "meetings": {
       "860d833d-742e-4b8d-b819-1b300455d480": {
-        "checked": "2026-12-03T09:15:36+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Gemeenteraad",
         "date": "2026-12-17",
         "label": "donderdag 17 december 2026",
@@ -323689,7 +323832,7 @@
         ]
       },
       "7a2ae701-743b-4c66-bc69-1ea646ee2483": {
-        "checked": "2026-12-03T09:15:36+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-26",
         "label": "donderdag 26 november 2026",
@@ -323710,7 +323853,7 @@
         ]
       },
       "8eadc9f7-a7ae-44ad-a78e-3596c9796e5d": {
-        "checked": "2026-12-03T09:15:36+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-12",
         "label": "donderdag 12 november 2026",
@@ -324018,7 +324161,7 @@
         "gemeente": "medemblik"
       },
       "ffb84298-f0ef-4890-ba06-bf40c3c65e6b": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Presidium",
         "date": "2026-12-07",
         "label": "maandag 7 december 2026",
@@ -324027,7 +324170,7 @@
         "agenda": []
       },
       "48e926c5-1642-494c-b07f-28b1148fd5db": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Presidium",
         "date": "2026-11-16",
         "label": "maandag 16 november 2026",
@@ -324054,7 +324197,7 @@
         ]
       },
       "a5344260-dca4-4884-8b61-4c52d5a7b54f": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Presidium",
         "date": "2026-10-05",
         "label": "maandag 5 oktober 2026",
@@ -324162,7 +324305,7 @@
         "gemeente": "medemblik"
       },
       "1dc4ba0e-a89b-467e-b615-34fd5495c2a1": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Auditcommissie",
         "date": "2026-12-09",
         "label": "woensdag 9 december 2026",
@@ -324225,7 +324368,7 @@
         "gemeente": "medemblik"
       },
       "b2e8194e-6b1b-4240-a0e4-49ee3e2082af": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Informatiebijeenkomst",
         "date": "2026-11-19",
         "label": "donderdag 19 november 2026 Informatiebijeenkomst Omgevingsvisie",
@@ -324238,7 +324381,7 @@
         ]
       },
       "7146dc5f-5af1-4a60-8167-a7eb2021eac4": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "type": "Informatiebijeenkomst",
         "date": "2026-11-02",
         "label": "maandag 2 november 2026 Informatiebijeenkomst College uitvoeringsprogramma (CUP) 2026-2030",
@@ -324358,7 +324501,7 @@
         "gemeente": "medemblik"
       },
       "9e498f8b-07fb-4377-b5e8-9ffbcc166e5b": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-10",
@@ -324377,7 +324520,7 @@
         ]
       },
       "9db3d2d0-d809-425c-a0dc-b2b8e08c4ac2": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-11-05",
@@ -324482,7 +324625,7 @@
         "label": "donderdag 12 februari 2026"
       },
       "56ef18cd-49e9-4512-858b-8762d2fe88c5": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-11-26",
@@ -324509,7 +324652,7 @@
         ]
       },
       "c16dc8fa-97c1-4f3a-a428-0f8ce219a1a7": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-10-22",
@@ -324571,7 +324714,7 @@
         "label": "donderdag 29 januari 2026"
       },
       "9efff6d9-1f0a-488c-a27c-b1f54410f4bd": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-11-19",
@@ -324586,7 +324729,7 @@
         ]
       },
       "3887b37a-acde-404f-978e-f2a085b2810b": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-10-08",
@@ -324646,7 +324789,7 @@
         "label": "donderdag 22 januari 2026"
       },
       "c62483ed-4da6-4fee-846f-29b58d90cf6c": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Auditcommissie",
         "date": "2026-10-06",
@@ -324676,7 +324819,7 @@
         "agenda": []
       },
       "2ec7cac3-575e-45c6-aacf-f9372f126ae4": {
-        "checked": "2026-12-03T09:00:54+00:00",
+        "checked": "2026-12-03T09:30:48+00:00",
         "gemeente": "medemblik",
         "type": "Informatiebijeenkomst",
         "date": "2026-12-10",
@@ -324708,7 +324851,7 @@
         ]
       },
       "5432b0b7-951e-4544-9cb3-f87328522d5d": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Auditcommissie",
         "date": "2026-12-15",
@@ -324717,7 +324860,7 @@
         "agenda": []
       },
       "14ac8c8c-a13c-4ece-9fb6-ed68ef69f7e2": {
-        "checked": "2026-12-03T09:16:29+00:00",
+        "checked": "2026-12-03T09:31:47+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-08",
@@ -324735,8 +324878,8 @@
       }
     },
     "meetings_listed": {
-      "medemblik": "2026-12-03T09:00:59+00:00",
-      "opmeer": "2026-12-03T09:01:41+00:00"
+      "medemblik": "2026-12-03T09:30:55+00:00",
+      "opmeer": "2026-12-03T09:31:51+00:00"
     },
     "koop": {
       "medemblik": {
@@ -325375,7 +325518,7 @@
         "tijd": "20:00"
       },
       "/Vergaderingen/Beeldvormende-commissievergadering-Bestuur-en-Bedrijfsvoering/2026/07-december/19:30": {
-        "checked": "2026-12-03T09:01:32+00:00",
+        "checked": "2026-12-03T09:31:43+00:00",
         "gemeente": "koggenland",
         "type": "Beeldvormende commissievergadering Bestuur en Bedrijfsvoering",
         "date": "2026-12-07",
@@ -325400,7 +325543,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Gemeenteraad/2026/14-december/20:00": {
-        "checked": "2026-12-03T09:01:32+00:00",
+        "checked": "2026-12-03T09:31:44+00:00",
         "gemeente": "koggenland",
         "type": "Gemeenteraad",
         "date": "2026-12-14",
@@ -325426,7 +325569,7 @@
       }
     },
     "go_listed": {
-      "koggenland": "2026-12-03T09:01:32+00:00"
+      "koggenland": "2026-12-03T09:31:43+00:00"
     }
   }
 }
