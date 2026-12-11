@@ -1,5 +1,1489 @@
 {
   "items": {
+    "9144dd43d5e0b32f606c7c69f7d4b44a22f73642fc92b513604166374802150e": {
+      "title": "05.D Gemeente Opmeer - Aangenomen amendement Stichting KCR2",
+      "url": "https://raad.koggenland.nl/Documenten/05-D-Gemeente-Opmeer-Aangenomen-amendement-Stichting-KCR2.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:42+00:00",
+      "last_change": "2026-12-11T16:17:42+00:00",
+      "hash": "",
+      "revisions": 2,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "motie_status": "Aangenomen",
+      "file_url": "https://raad.koggenland.nl/Documenten/05-D-Gemeente-Opmeer-Aangenomen-amendement-Stichting-KCR2.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.D Gemeente Opmeer - Aangenomen amendement Stichting KCR2|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "file_hash": "51b490635636e74fc92efd785e30ce5fe0eb54a5cf1c1958b401a51ed6e2544d",
+      "content_checked": "2026-12-11T16:17:42+00:00",
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "changes": [
+        {
+          "at": "2026-12-11T16:17:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "87505bb909e634196af56fbc9ffbc62632f8e872138def4ace465ff4ff68b7b8": {
+      "title": "05.A Gemeente Zaanstad - Motie vreemd aan de orde Solidariteit met bedreigde collega's",
+      "url": "https://raad.koggenland.nl/Documenten/05-A-Gemeente-Zaanstad-Motie-vreemd-aan-de-orde-Solidariteit-met-bedreigde-collega-s.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:41+00:00",
+      "last_change": "2026-12-11T16:17:41+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-A-Gemeente-Zaanstad-Motie-vreemd-aan-de-orde-Solidariteit-met-bedreigde-collega-s.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.A Gemeente Zaanstad - Motie vreemd aan de orde Solidariteit met bedreigde collega's|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:41+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 34 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "From: Mailbox Raadsgriffie <Raadsgriffie@zaanstad.nl>",
+            "Sent: maandag 22 juni 2026 15:13:40",
+            "To: Mailbox Raadsgriffie"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:41+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "5be7af3c0bff14ad3cd586fd7626cf506ff364b20a5ae8785c6cd9f48cabe081": {
+      "title": "05.C Gemeente Hengelo - Motie Een aanval op 1 is een aanval op allen",
+      "url": "https://raad.koggenland.nl/Documenten/05-C-Gemeente-Hengelo-Motie-Een-aanval-op-1-is-een-aanval-op-allen.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:41+00:00",
+      "last_change": "2026-12-11T16:17:41+00:00",
+      "hash": "",
+      "revisions": 2,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-C-Gemeente-Hengelo-Motie-Een-aanval-op-1-is-een-aanval-op-allen.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.C Gemeente Hengelo - Motie Een aanval op 1 is een aanval op allen|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "file_hash": "b031044bf9b85b257ba815063fa4ef31deb69b241805c26fa05c8a5d6597b449",
+      "content_checked": "2026-12-11T16:17:41+00:00",
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "changes": [
+        {
+          "at": "2026-12-11T16:17:41+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "1b07cece1a704d5c44206b731d44bac4454a7b9d5c413f346621ae1f5c1a67c2": {
+      "title": "05.F Gemeente Hoorn - Wilde motie Toenemende dak- en thuisloosheid vraagt om landelijke actie",
+      "url": "https://raad.koggenland.nl/Documenten/05-F-Gemeente-Hoorn-Wilde-motie-Toenemende-dak-en-thuisloosheid-vraagt-om-landelijke-actie.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:40+00:00",
+      "last_change": "2026-12-11T16:17:40+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-F-Gemeente-Hoorn-Wilde-motie-Toenemende-dak-en-thuisloosheid-vraagt-om-landelijke-actie.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.F Gemeente Hoorn - Wilde motie Toenemende dak- en thuisloosheid vraagt om landelijke actie|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:40+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:33+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 90 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "EEMOORN",
+            "partij voor",
+            "Hart"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:40+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "6f5c2c8efbf8e2d72a6b02ffff0cf1cfff4740ab0543c9a33d16428253caa5b3": {
+      "title": "05.E Gemeente Enkhuizen - Aangenomen amendement Stichting KCR2",
+      "url": "https://raad.koggenland.nl/Documenten/05-E-Gemeente-Enkhuizen-Aangenomen-amendement-Stichting-KCR2.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:40+00:00",
+      "last_change": "2026-12-11T16:17:40+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "motie_status": "Aangenomen",
+      "file_url": "https://raad.koggenland.nl/Documenten/05-E-Gemeente-Enkhuizen-Aangenomen-amendement-Stichting-KCR2.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.E Gemeente Enkhuizen - Aangenomen amendement Stichting KCR2|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:40+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:32+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 71 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Amendement",
+            "(overeenkomstig artikel 34 van het Reglement van Orde)",
+            "Titel: wijzigen besluit instellen KCR2"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:40+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "231a6ca2e2ba293201c01127a5c421546233a5a77f3c4da857a73fcbf71bc7ea": {
+      "title": "05.21 Inwoners - Mail Verkeersontsluiting en verkeersbelasting nieuwbouw Bovebo (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-21-Inwoners-Mail-Verkeersontsluiting-en-verkeersbelasting-nieuwbouw-Bovebo-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:39+00:00",
+      "last_change": "2026-12-11T16:17:39+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-21-Inwoners-Mail-Verkeersontsluiting-en-verkeersbelasting-nieuwbouw-Bovebo-Geanonimiseerd.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.21 Inwoners - Mail Verkeersontsluiting en verkeersbelasting nieuwbouw Bovebo (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:39+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 42 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "-----Oorspronkelijk bericht-----",
+            "Van: <",
+            "@hotmail.com>"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "16d8bc921ea194c3818c4a82cddd8f73f59578f17e975af83d48c9af9e7d522d": {
+      "title": "05.19 Koninklijke Horeca Nederland - Brief Strijd tegen wegwerpplastic",
+      "url": "https://raad.koggenland.nl/Documenten/05-19-Koninklijke-Horeca-Nederland-Brief-Strijd-tegen-wegwerpplastic.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:39+00:00",
+      "last_change": "2026-12-11T16:17:39+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-19-Koninklijke-Horeca-Nederland-Brief-Strijd-tegen-wegwerpplastic.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.19 Koninklijke Horeca Nederland - Brief Strijd tegen wegwerpplastic|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:39+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 112 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "KONINKLIJK VERBOND VAN ONDERNEMERS HORECA.",
+            "EN AANVERWANT BEDRIJF.",
+            "HORECA NEDERLAND."
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:39+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "54b2e77aa527c6e73f90c86932aeb1f522f851e149255cd4f27ecfe16acdd6df": {
+      "title": "05.18 Mail Inwoner - Ursemmerhof (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-18-Mail-Inwoner-Ursemmerhof-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:38+00:00",
+      "last_change": "2026-12-11T16:17:38+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-18-Mail-Inwoner-Ursemmerhof-Geanonimiseerd.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.18 Mail Inwoner - Ursemmerhof (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:38+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 20 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Van:",
+            "Verzonden: dinsdag 22 september 2026 01:22",
+            "Aan:"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:38+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "7eac969d505d6e4362ebf28e01da237974d7faff5f6b27763103e4d87c27a1a9": {
+      "title": "05.15 Volt - Verzoek aanpassen artikel 7 VNG model subsidie regeling decentrale politieke partijen",
+      "url": "https://raad.koggenland.nl/Documenten/05-15-Volt-Verzoek-aanpassen-artikel-7-VNG-model-subsidie-regeling-decentrale-politieke-partijen.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:38+00:00",
+      "last_change": "2026-12-11T16:17:38+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-15-Volt-Verzoek-aanpassen-artikel-7-VNG-model-subsidie-regeling-decentrale-politieke-partijen.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.15 Volt - Verzoek aanpassen artikel 7 VNG model subsidie regeling decentrale politieke partijen|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:38+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 192 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Oproep: kies voor eerlijke verdeling van partijsubsidie",
+            "Beste Colleges, Raden en Provinciale Staten,",
+            "Dit document gaat over de verdeling van €5,45 miljoen subsidie aan alle decentrale politieke"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:38+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "77bd2e904ce7b98070602208cc54cbd1da01ce47c77f1679b1bed749f6f2961a": {
+      "title": "05.B Gemeente Zoetermeer - Aangenomen motie Solidair met bedreigde collega's",
+      "url": "https://raad.koggenland.nl/Documenten/05-B-Gemeente-Zoetermeer-Aangenomen-motie-Solidair-met-bedreigde-collega-s.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:37+00:00",
+      "last_change": "2026-12-11T16:17:37+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "motie_status": "Aangenomen",
+      "file_url": "https://raad.koggenland.nl/Documenten/05-B-Gemeente-Zoetermeer-Aangenomen-motie-Solidair-met-bedreigde-collega-s.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.B Gemeente Zoetermeer - Aangenomen motie Solidair met bedreigde collega's|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:37+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 81 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "ZOETERÍIIETR",
+            "M[T TIKÀÅft,VOOR IIKÀÅR",
+            "ZOETERMEER"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:37+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "44072f7554ff04155ac02d82f19ae908d47d88444b9dabea63d5b75a301e930d": {
+      "title": "05.12 Particulier - Mail Waterleiding natuurgebieden (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-12-Particulier-Mail-Waterleiding-natuurgebieden-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:37+00:00",
+      "last_change": "2026-12-11T16:17:37+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-12-Particulier-Mail-Waterleiding-natuurgebieden-Geanonimiseerd.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.12 Particulier - Mail Waterleiding natuurgebieden (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:37+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:24+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 177 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Van: DJ P",
+            "Me 2hoocom> (geanonimiseerd)",
+            "Verzonden: woensdag 9 september 2026 16:37"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:37+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "ca9e81cf376da97eadc274747e759c29a753c14e05b9cb29a37981934cac1032": {
+      "title": "05.11 Brief BeWonersCommissie Rozenstaete - Politiek Afvalverwerking (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-11-Brief-BeWonersCommissie-Rozenstaete-Politiek-Afvalverwerking-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:36+00:00",
+      "last_change": "2026-12-11T16:17:36+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-11-Brief-BeWonersCommissie-Rozenstaete-Politiek-Afvalverwerking-Geanonimiseerd.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.11 Brief BeWonersCommissie Rozenstaete - Politiek Afvalverwerking (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:36+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:24+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 47 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Geacht partijbestuur,",
+            "Enige tijd geleden ontvingen wij als BeWonersCommissie Rozenstaete signalen, dat",
+            "er waarschijnlijk in 2027 een ander systeem gehanteerd gaat worden met betrekking"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:36+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "bfe8278bd153726ce681a4c5654ff7d908d2b3c7234c16ed4f6ef6c09ea1b325": {
+      "title": "05.08 Victor Gymsportvereniging - Brief Gymzaal Victor Gymsportvereniging en basisschool De Caegh",
+      "url": "https://raad.koggenland.nl/Documenten/05-08-Victor-Gymsportvereniging-Brief-Gymzaal-Victor-Gymsportvereniging-en-basisschool-De-Caegh.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:36+00:00",
+      "last_change": "2026-12-11T16:17:36+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-08-Victor-Gymsportvereniging-Brief-Gymzaal-Victor-Gymsportvereniging-en-basisschool-De-Caegh.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.08 Victor Gymsportvereniging - Brief Gymzaal Victor Gymsportvereniging en basisschool De Caegh|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:36+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:22+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 49 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Victor Gymsportvereniging Obdam",
+            "MN > ooo cen (geanonimiseerd)",
+            "SKO West-Friesland"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:36+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "4f83a9fcdffc1cc92659c3b3e19f1982f405ee5b614d6d1352e8aee6ed1d15d8": {
+      "title": "05.17 Onderzoeksraad voor Veiligheid - Brief en rapport Veiligheid van kinderen in de asielnoodopvan",
+      "url": "https://raad.koggenland.nl/Documenten/05-17-Onderzoeksraad-voor-Veiligheid-Brief-en-rapport-Veiligheid-van-kinderen-in-de-asielnoodopvan.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:35+00:00",
+      "last_change": "2026-12-11T16:17:35+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-17-Onderzoeksraad-voor-Veiligheid-Brief-en-rapport-Veiligheid-van-kinderen-in-de-asielnoodopvan.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.17 Onderzoeksraad voor Veiligheid - Brief en rapport Veiligheid van kinderen in de asielnoodopvan|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:35+00:00",
+      "kw_notified": [
+        "asielopvang"
+      ],
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:27+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 6259 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "1 van 2",
+            "Lange Voorhout 9, 2514 EA Den Haag",
+            "Postbus 95404, 2509 CK Den Haag"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "03038092d3fa2cbabbe07f94578f5dd37c2893992f9b734ff5b3dd2b39077160": {
+      "title": "05.14 Brief en bijlage Kennisnetwerk participatie en uitdaagrecht - Kansen met het Uitdaagrecht",
+      "url": "https://raad.koggenland.nl/Documenten/05-14-Brief-en-bijlage-Kennisnetwerk-participatie-en-uitdaagrecht-Kansen-met-het-Uitdaagrecht.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:35+00:00",
+      "last_change": "2026-12-11T16:17:35+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-14-Brief-en-bijlage-Kennisnetwerk-participatie-en-uitdaagrecht-Kansen-met-het-Uitdaagrecht.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.14 Brief en bijlage Kennisnetwerk participatie en uitdaagrecht - Kansen met het Uitdaagrecht|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:35+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 861 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Aan de gemeenteraad",
+            "Santpoort-Noord, 14 september 2026",
+            "Geachte raad,"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "8dc54ee05d592bb89642b6eff8eae3cd0713a20eeaba1fe3057ce7e402579b0b": {
+      "title": "05.06 Burgerinitiatief Ons Koggenland - Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord",
+      "url": "https://raad.koggenland.nl/Documenten/05-06-Burgerinitiatief-Ons-Koggenland-Ontwikkelingen-omtrent-bedrijventerrein-Vredemaker-Noord.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:35+00:00",
+      "last_change": "2026-12-11T16:17:35+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-06-Burgerinitiatief-Ons-Koggenland-Ontwikkelingen-omtrent-bedrijventerrein-Vredemaker-Noord.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.06 Burgerinitiatief Ons Koggenland - Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:35+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:21+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 86 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Avenhorn, 20-08-2026",
+            "Onderwerp:",
+            "Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "c596b888e14225d04400b3651423cdd427924e7ec9925c4389aaab5104a7a45d": {
+      "title": "05.20 Inwoner - brief aan de raad over de asielopvang (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-20-Inwoner-brief-aan-de-raad-over-de-asielopvang-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:34+00:00",
+      "last_change": "2026-12-11T16:17:34+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-20-Inwoner-brief-aan-de-raad-over-de-asielopvang-Geanonimiseerd.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.20 Inwoner - brief aan de raad over de asielopvang (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_hits": [
+        "asielopvang"
+      ],
+      "kw_notified": [
+        "asielopvang"
+      ],
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:34+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 194 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Aan de leden van de gemeenteraad en de gemeenteraadsfracties",
+            "Ursem, 23 september 2026",
+            "Betreft: zorgen en vragen over het voorgenomen AZC aan de Julianastraat 33 in"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:34+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "656fe5bb68ea763801a94901fd6f130b9b849df47fcf514d6f65d089264f7966": {
+      "title": "05.10 Mail NVvTO - Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplichtwet",
+      "url": "https://raad.koggenland.nl/Documenten/05-10-Mail-NVvTO-Oproep-tot-zorgvuldig-handelen-bij-artikel-5-onder-b-Leerplichtwet.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:34+00:00",
+      "last_change": "2026-12-11T16:17:34+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-10-Mail-NVvTO-Oproep-tot-zorgvuldig-handelen-bij-artikel-5-onder-b-Leerplichtwet.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.10 Mail NVvTO - Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplichtwet|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:34+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:23+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 61 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Van: bestuur@nvvto.nl <bestuur@nvvto.nl>",
+            "Verzonden: vrijdag 4 september 2026 17:10",
+            "Onderwerp: Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplicht wet"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:34+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "06a7e11d28063165045f8e97e7ea4d8cf84fa8725b402d050ebdaff7f3abe081": {
+      "title": "05.09 Mail Inwoner - Bovebo project Hensbroek (Geanonimiseerd)",
+      "url": "https://raad.koggenland.nl/Documenten/05-09-Mail-Inwoner-Bovebo-project-Hensbroek-Geanonimiseerd.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:32+00:00",
+      "last_change": "2026-12-11T16:17:32+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-09-Mail-Inwoner-Bovebo-project-Hensbroek-Geanonimiseerd.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.09 Mail Inwoner - Bovebo project Hensbroek (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:32+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:23+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 15 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "an: WMeouicknet.nl- (geanonimiseerd) (geanonimiseerd)(geanonimiseerd)",
+            "Verzonden: zaterdag 29 augustus 2026 15:01",
+            "Aan: Griffie Koggenland SWMekoogentand.nl> (geanonimiseerd)"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:32+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "0b04de0ab242addacf3d7f96cdaf05308bbb6aaa7fa4d0ab25bd1facb05c6fd1": {
+      "title": "05.02 Westfriese Bibliotheken - Jaarverslag 2025",
+      "url": "https://raad.koggenland.nl/Documenten/05-02-Westfriese-Bibliotheken-Jaarverslag-2025.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:31+00:00",
+      "last_change": "2026-12-11T16:17:31+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-02-Westfriese-Bibliotheken-Jaarverslag-2025.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.02 Westfriese Bibliotheken - Jaarverslag 2025|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:31+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:01:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 1098 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "1 Jaarverslag Westfriese Bibliotheken 2025",
+            "Jaarverslag",
+            "2025"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "8a02011401dd552e16bf0e1d3f521538cb1a632f99aba71ce7d69eb9b2755c2a": {
+      "title": "05.16 Vereniging DURF-Urg. verz. onderzoek ontwikkelingen Ursemmerhof en gemeentelijk voorkeursrecht",
+      "url": "https://raad.koggenland.nl/Documenten/05-16-Vereniging-DURF-Urg-verz-onderzoek-ontwikkelingen-Ursemmerhof-en-gemeentelijk-voorkeursrecht.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:30+00:00",
+      "last_change": "2026-12-11T16:17:30+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-16-Vereniging-DURF-Urg-verz-onderzoek-ontwikkelingen-Ursemmerhof-en-gemeentelijk-voorkeursrecht.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.16 Vereniging DURF-Urg. verz. onderzoek ontwikkelingen Ursemmerhof en gemeentelijk voorkeursrecht|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:30+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:27+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 214 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "van: EN <eomnain-com=",
+            "Verzonden: donderdag 17 september 2026 13:55",
+            "Aan: NN <ekoogenland.nl>;"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "43b0e33d4af22652ef86cc2f14dc3f66d2d3acaf0b2f0809218e0b9f90b7f4c8": {
+      "title": "05.13 Brief MD Wereld-WC-Dag - Wat deed uw gemeente afgelopen jaar om toiletvriendelijker te worden?",
+      "url": "https://raad.koggenland.nl/Documenten/05-13-Brief-MD-Wereld-WC-Dag-Wat-deed-uw-gemeente-afgelopen-jaar-om-toiletvriendelijker-te-worden.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:29+00:00",
+      "last_change": "2026-12-11T16:17:29+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-13-Brief-MD-Wereld-WC-Dag-Wat-deed-uw-gemeente-afgelopen-jaar-om-toiletvriendelijker-te-worden.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.13 Brief MD Wereld-WC-Dag - Wat deed uw gemeente afgelopen jaar om toiletvriendelijker te worden?|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:29+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:25+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 33 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Geacht raadslid,",
+            "Op 19 november is het Wereld-WC-Dag.",
+            "Op deze dag publiceert MDL Fonds haar"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "1dc1e24c0661089179a85af767a6d3b39e5759eceedc77b1403e23b78049ea3a": {
+      "title": "05.01 Inwoner - Werkwijze Handhaving",
+      "url": "https://raad.koggenland.nl/Documenten/05-01-Inwoner-Werkwijze-Handhaving.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:29+00:00",
+      "last_change": "2026-12-11T16:17:29+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-01-Inwoner-Werkwijze-Handhaving.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.01 Inwoner - Werkwijze Handhaving|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:29+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:01:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 36 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Beste leden van de raad,",
+            "ik wil de werkwijze van Handhaving onder de aandacht brengen want naar mijn gevoel",
+            "valt daar niet veel mee te bereiken."
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "a8459cdc13204b4706b0af57fd976ccbbf20c4ecd752c0ade773a4b107077c03": {
+      "title": "05.04 Inwoner - Herinrichting vogelwijk Obdam",
+      "url": "https://raad.koggenland.nl/Documenten/05-04-Inwoner-Herinrichting-vogelwijk-Obdam-1.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:28+00:00",
+      "last_change": "2026-12-11T16:17:28+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.05 Overige ingekomen stukken"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/05-04-Inwoner-Herinrichting-vogelwijk-Obdam-1.pdf",
+      "rapport": "Ingekomen stuk",
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.05 Overige ingekomen stukken",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.04 Inwoner - Herinrichting vogelwijk Obdam|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:28+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:16:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 36 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "Aan: burgemeester en wethouders van de gemeente Koggenland.",
+            "cc: _ alle gemeenteraadsleden.",
+            "PE, 9 uti 2026 (geanonimiseerd)"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "2d8f0bd8d81e58c3bd612fc8f0f397415150ad988269a86373fb04b453eb338b": {
+      "title": "04.03 Provincie Noord-Holland - Brief Gemeenschappelijk Financieel Toezichtkader 2026",
+      "url": "https://raad.koggenland.nl/Documenten/04-03-Provincie-Noord-Holland-Brief-Gemeenschappelijk-Financieel-Toezichtkader-2026.pdf",
+      "source": "Raadsstukken",
+      "gemeente": "koggenland",
+      "first_seen": "2026-11-05T09:04:28+00:00",
+      "updated": "2026-12-11T16:17:24+00:00",
+      "last_change": "2026-12-11T16:17:24+00:00",
+      "hash": "",
+      "revisions": 3,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2026-10-05",
+          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
+          "agendapunt": "2.07.04 Informatie vanuit samenwerkingsverbanden"
+        }
+      ],
+      "file_url": "https://raad.koggenland.nl/Documenten/04-03-Provincie-Noord-Holland-Brief-Gemeenschappelijk-Financieel-Toezichtkader-2026.pdf",
+      "rapport": null,
+      "doc_date": "2026-10-05",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
+      "agendapunt": "2.07.04 Informatie vanuit samenwerkingsverbanden",
+      "last_seen": "2026-11-21",
+      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.04 Informatie vanuit samenwerkingsverbanden",
+      "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|04.03 Provincie Noord-Holland - Brief Gemeenschappelijk Financieel Toezichtkader 2026|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.04 Informatie vanuit samenwerkingsverbanden",
+      "missing_count": 0,
+      "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
+      "content_checked": "2026-12-11T16:17:24+00:00",
+      "changes": [
+        {
+          "at": "2026-11-22T13:01:48+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 2532 verwijderd of vervangen",
+          "added": [
+            "Beveiligingscontrole",
+            "Wij controleren uw verbinding.",
+            "Dit duurt slechts enkele seconden."
+          ],
+          "removed": [
+            "POSTBUS 3007 | 2001 DA HAARLEM Gedeputeerde Staten",
+            "Aan de gemeenteraden van de provincie Noord-Holland.",
+            "B&S/Unit Toezicht"
+          ]
+        },
+        {
+          "at": "2026-12-11T16:17:24+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "3 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Anubis kon zijn JavaScript niet laden.",
+            "De server is mogelijk overbelast.",
+            "Laad de pagina opnieuw om het nog eens te proberen."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "07054605f42d4e0af5aae49d0168afead9880e6353f8ba93ee69d31171bbd3ec": {
       "title": "05.07 Vereniging DURF - Verzoek om directe controle grondverzet camping Ursemmerhof (Geanonimiseerd)",
       "url": "https://raad.koggenland.nl/Documenten/05-07-Vereniging-DURF-Verzoek-om-directe-controle-grondverzet-camping-Ursemmerhof-Geanonimiseerd.pdf",
@@ -9119,7 +10603,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/2e380d9c-34af-4f45-ab31-196664e0ed35"
         }
       ],
-      "content_checked": "2026-12-11T10:04:47+00:00",
+      "content_checked": "2026-12-11T16:18:41+00:00",
       "kw_sig": "5ae1c58d6943|1260d40b5474aa33b44b35c9712583c7071818b932e0ed4953a1913d721a6426|Agenda en stukken algemeen bestuur van 9 december 2026|Ingekomen stukken",
       "changes": [
         {
@@ -9192,7 +10676,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/1d00f787-a792-48ed-a37a-5dd6c4ea0320"
         }
       ],
-      "content_checked": "2026-12-11T10:04:46+00:00",
+      "content_checked": "2026-12-11T16:18:38+00:00",
       "kw_sig": "5ae1c58d6943|c0082582a0dfe540286c3254abe91d651c9a357d73389ea3bc25b3187d70d24c|Ledenbrief - Bekendmaking van het ontbreken van andere kandidaten voor VNG-bestuur en commissies|Ingekomen stukken",
       "report_pass": "2026-12-11T00:02:32+00:00",
       "changes": [
@@ -11164,7 +12648,7 @@
       "excerpt": "Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "missing_count": 0,
       "text_hash": "eaf7b431478ae3b094788297cdf11202b4d5c4f51f25e3a31b5edecbd118532c",
-      "content_checked": "2026-12-11T10:04:47+00:00",
+      "content_checked": "2026-12-11T16:18:39+00:00",
       "kw_sig": "5ae1c58d6943|eaf7b431478ae3b094788297cdf11202b4d5c4f51f25e3a31b5edecbd118532c|20261210 Amendement A10.2 CDA PRO VVD GB LPO over voorbereidingskrediet KC Opmeer-Spanbroek en onderzoek bibliotheek|Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "content_error": "401 Client Error: Unauthorized for url: https://opmeer.bestuurlijkeinformatie.nl/Document/View/05c1690e-4978-47bc-a248-a"
     },
@@ -11207,7 +12691,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/d688c570-796b-4e9e-9352-7a21ab8712cc"
         }
       ],
-      "content_checked": "2026-12-11T10:04:11+00:00",
+      "content_checked": "2026-12-11T16:18:32+00:00",
       "kw_sig": "5ae1c58d6943|e2f432872e77a11fd4678c5f487b0dca35954d535b22458e9ee1f4cc241a7854|Provinciaal verslag asielopvang Noord-Holland – t.a.v. gemeenteraden regio Noord-Holland Noord|Ingekomen stukken",
       "kw_hits": [
         "asielopvang"
@@ -12805,7 +14289,7 @@
       "excerpt": "Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "missing_count": 0,
       "text_hash": "648ee04e5a8206d944101417c522f43553b1fb838a0351cf490508c20f391f58",
-      "content_checked": "2026-12-11T10:04:06+00:00",
+      "content_checked": "2026-12-11T16:18:24+00:00",
       "kw_sig": "5ae1c58d6943|648ee04e5a8206d944101417c522f43553b1fb838a0351cf490508c20f391f58|20261130 Amendement A10.1 KERN8 over niet beschikbaar stellen krediet en behoud bibliotheek huidige locatie|Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "content_error": "401 Client Error: Unauthorized for url: https://opmeer.bestuurlijkeinformatie.nl/Document/View/ca58a42b-aa07-4b85-a802-4"
     },
@@ -12836,7 +14320,7 @@
       "excerpt": "Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "missing_count": 0,
       "text_hash": "ae3feb1b6e52b2e5eb426884c8193fdcd8a36deb99bef86937cba9ac2995c9d5",
-      "content_checked": "2026-12-11T10:04:06+00:00",
+      "content_checked": "2026-12-11T16:18:25+00:00",
       "kw_sig": "5ae1c58d6943|ae3feb1b6e52b2e5eb426884c8193fdcd8a36deb99bef86937cba9ac2995c9d5|20261210 Amendement A10.2 CDA PRO VVD over voorbereidingskrediet KC Opmeer-Spanbroek en onderzoek bibliotheek|Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "content_error": "401 Client Error: Unauthorized for url: https://opmeer.bestuurlijkeinformatie.nl/Document/View/23400134-738e-4a2d-94ed-5"
     },
@@ -12867,7 +14351,7 @@
       "excerpt": "Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027",
       "missing_count": 0,
       "text_hash": "2bbe78ff9b5d278d1d91a5b9fcd90ba4132ab69332118df4902066095943365e",
-      "content_checked": "2026-12-11T10:04:06+00:00",
+      "content_checked": "2026-12-11T16:18:26+00:00",
       "kw_sig": "5ae1c58d6943|2bbe78ff9b5d278d1d91a5b9fcd90ba4132ab69332118df4902066095943365e|20261130 KERN8 M10.1 Motie over financiele gevolgen besluit bibliotheek|Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 10 Voorbereidingskredieten Huisvestingsprogramma onderwijs 2027"
     },
     "4faf9f240ffe0b19b6c74f0dd4c9ffb7397832e99f1ec79be8a89f9e3cfa1b94": {
@@ -12897,7 +14381,7 @@
       "excerpt": "Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 12 Voorbereidingskrediet verbouwing en herinrichting gemeentehuis",
       "missing_count": 0,
       "text_hash": "5979d6038bbec8e000f745f0dfa62341d284effcfa3749a7c163f12dfdda0f74",
-      "content_checked": "2026-12-11T10:04:07+00:00",
+      "content_checked": "2026-12-11T16:18:27+00:00",
       "kw_sig": "5ae1c58d6943|5979d6038bbec8e000f745f0dfa62341d284effcfa3749a7c163f12dfdda0f74|20261210 Amendement A12.1 VVD GB LPO PRO CDA over voorbereidingskrediet huisvesting gemeentehuis|Besluitvormende raadsvergadering donderdag 10 december 2026 · agendapunt 12 Voorbereidingskrediet verbouwing en herinrichting gemeentehuis"
     },
     "1a37254aa58924247a4bb8c8cd384ca6a44ab0393e65620bfee645b407c4aca8": {
@@ -14703,7 +16187,7 @@
       "excerpt": "Vanwege de verwachte drukte op donderdag 10 december is het aantal plaatsen in de raadzaal beperkt. Volg de vergadering daarom eenvoudig live via de website van de gemeenteraad.",
       "missing_count": 0,
       "text_hash": "a7eeeaf4a98ed8620a2310a7c81ae4b045944b7eb30dcc245fe5f51a8ae3b975",
-      "content_checked": "2026-12-11T10:04:43+00:00",
+      "content_checked": "2026-12-11T16:18:34+00:00",
       "kw_sig": "5ae1c58d6943|a7eeeaf4a98ed8620a2310a7c81ae4b045944b7eb30dcc245fe5f51a8ae3b975|Vanwege drukte beperkte ruimte in de raadzaal morgenavond|Vanwege de verwachte drukte op donderdag 10 december is het aantal plaatsen in de raadzaal beperkt. Volg de vergadering daarom eenvoudig live via de website van de gemeenteraad."
     },
     "f6488dea3da59a4ff0477137e660553220931a247d5cd8a2146aa7197a50bcfa": {
@@ -26670,7 +28154,7 @@
       "excerpt": "Hoe willen de inwoners van Koggenland in de toekomst recreëren rondom de Ursemmerplas? De gemeente hoort graag van hen wat zij belangrijk vinden.",
       "missing_count": 0,
       "text_hash": "8aff920c9ee2f17d5ce717c3508c2cc0bf47bfa52d4d76c0626973b815bdd0ab",
-      "content_checked": "2026-12-11T10:04:02+00:00",
+      "content_checked": "2026-12-11T16:18:15+00:00",
       "kw_sig": "5ae1c58d6943|8aff920c9ee2f17d5ce717c3508c2cc0bf47bfa52d4d76c0626973b815bdd0ab|Wandelbezoek op terrein Ursemmerplas: denk mee over de toekomst|Hoe willen de inwoners van Koggenland in de toekomst recreëren rondom de Ursemmerplas? De gemeente hoort graag van hen wat zij belangrijk vinden.",
       "changes": [
         {
@@ -27952,7 +29436,7 @@
       "excerpt": "Gemeenteraad 14 december 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
       "missing_count": 0,
       "text_hash": "2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20",
-      "content_checked": "2026-12-11T10:04:41+00:00",
+      "content_checked": "2026-12-11T16:18:32+00:00",
       "kw_sig": "5ae1c58d6943|2b6d70ba3f4d15cea5db373dcbec7657fe8c2300980337eeb9d5dceed5399a20|05.04b Inwoner - Brandbrief KSO julianastraat 33 Avenhorn (Geanonimiseerd)|Gemeenteraad 14 december 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
       "kw_events": [
         {
@@ -27996,8 +29480,7 @@
           "removed": []
         }
       ],
-      "change_type": "Tekst gewijzigd",
-      "content_error": "HTTPSConnectionPool(host='martijn-media.nl', port=443): Read timed out. (read timeout=30)"
+      "change_type": "Tekst gewijzigd"
     },
     "55d1769a7c51a6b4379abadd602a90250b0d65459d8299939e24b640dba09980": {
       "title": "11 Vastgestelde Tarieventabel Leges 2027",
@@ -30173,7 +31656,7 @@
       "excerpt": "Tijdens de eerste vergadering van de nieuwe kindergemeenteraad kreeg Lauren van de Sint Bernadetteschool in Zuidermeer de meeste stemmen.",
       "missing_count": 0,
       "text_hash": "1cc41bacd175df503aaa64a84798d5cc6e3d2c60f2fea7231427a2d044e046dc",
-      "content_checked": "2026-12-11T10:04:42+00:00",
+      "content_checked": "2026-12-11T16:18:33+00:00",
       "kw_sig": "5ae1c58d6943|1cc41bacd175df503aaa64a84798d5cc6e3d2c60f2fea7231427a2d044e046dc|Lauren is de nieuwe kinderburgemeester van Koggenland|Tijdens de eerste vergadering van de nieuwe kindergemeenteraad kreeg Lauren van de Sint Bernadetteschool in Zuidermeer de meeste stemmen."
     },
     "c88861fef6a6d92c207af0a7b1fc81dc4bd4f64ddfc8d295eac290283545f4ec": {
@@ -30205,7 +31688,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/33bb4a73-aa5a-4e25-9a92-8fb605b0b14d"
         }
       ],
-      "content_checked": "2026-12-11T10:04:04+00:00",
+      "content_checked": "2026-12-11T16:18:21+00:00",
       "kw_sig": "5ae1c58d6943|cbbfd36103d2fe1223317362b55ceca6ec8174a5f8b27fd6b8c34b7824beb264|Brief besluitvorming oprichting en deelname stichting KCR2|Ingekomen stukken",
       "report_pass": "2026-12-11T00:02:32+00:00"
     },
@@ -30238,7 +31721,7 @@
           "u": "https://opmeer.bestuurlijkeinformatie.nl/Document/View/504c124b-2d0d-4e9d-82cc-9a4cca78c10c"
         }
       ],
-      "content_checked": "2026-12-11T10:04:05+00:00",
+      "content_checked": "2026-12-11T16:18:23+00:00",
       "kw_sig": "5ae1c58d6943|21e8c8b1e5d595deb36f56680e59f77f0e8341375c96af476b1efb37124d5a7e|VNG Raadsledennieuwsbrief|Ingekomen stukken",
       "report_pass": "2026-12-11T00:02:32+00:00"
     },
@@ -38270,7 +39753,7 @@
       "excerpt": "Cor en Annie van Stralen - Vriend uit Spanbroek zijn 60 jaar getrouwd. Cor is 84 jaar, Annie 83. Op maandag 30 november, op hun trouwdag, kwam de burgemeester het echtpaar feliciteren, met een bloemstuk.",
       "missing_count": 0,
       "text_hash": "97ba2822f14c1e194a9198f22e3dc4f7744ec9729201d781b3364822744cb250",
-      "content_checked": "2026-12-11T10:04:07+00:00",
+      "content_checked": "2026-12-11T16:18:28+00:00",
       "kw_sig": "5ae1c58d6943|97ba2822f14c1e194a9198f22e3dc4f7744ec9729201d781b3364822744cb250|Groot feest voor echtpaar Van Stralen - Vriend: 60 jaar getrouwd|Cor en Annie van Stralen - Vriend uit Spanbroek zijn 60 jaar getrouwd. Cor is 84 jaar, Annie 83. Op maandag 30 november, op hun trouwdag, kwam de burgemeester het echtpaar feliciteren, met een bloemstuk."
     },
     "17b3d4fb7cd7ae976c73db82e84398edda1657a29dad0ef88915ef8d4574166a": {
@@ -41733,7 +43216,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 6 Bestuurlijke termijnagenda (BTA)",
       "missing_count": 0,
       "text_hash": "2a8bed7eab43e38fe4ccb02328d506126c6dd1c0088429570c05fdea0d3097af",
-      "content_checked": "2026-12-11T10:04:02+00:00",
+      "content_checked": "2026-12-11T16:18:15+00:00",
       "kw_sig": "5ae1c58d6943|2a8bed7eab43e38fe4ccb02328d506126c6dd1c0088429570c05fdea0d3097af|00 Voorstel Bestuurlijke termijn agenda (BTA) januari 2027 e.v.|Raadscommissie donderdag 3 december 2026 · agendapunt 6 Bestuurlijke termijnagenda (BTA)"
     },
     "a7423c0155458ebe078e797419415b732f122f6a066d53cd156be26da2ceb27b": {
@@ -41763,7 +43246,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 6 Bestuurlijke termijnagenda (BTA)",
       "missing_count": 0,
       "text_hash": "90f13711eeb4fb2f3fb3caf8f089c0a3662eead07855cf7f1e0ca9f71e0bf2bb",
-      "content_checked": "2026-12-11T10:04:05+00:00",
+      "content_checked": "2026-12-11T16:18:23+00:00",
       "kw_sig": "5ae1c58d6943|90f13711eeb4fb2f3fb3caf8f089c0a3662eead07855cf7f1e0ca9f71e0bf2bb|01 BTA januari 2027 e.v.|Raadscommissie donderdag 3 december 2026 · agendapunt 6 Bestuurlijke termijnagenda (BTA)",
       "content_error": "401 Client Error: Unauthorized for url: https://medemblik.bestuurlijkeinformatie.nl/Document/View/e5ef7681-741d-4097-a5f"
     },
@@ -41803,7 +43286,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/52639579-f1da-48bd-9447-13a9d9c7b12e"
         }
       ],
-      "content_checked": "2026-12-10T16:03:52+00:00",
+      "content_checked": "2026-12-11T16:17:52+00:00",
       "kw_sig": "5ae1c58d6943|f6dad9d09a65232dd6ca257e9b32df3b12b4a41c677b7b807c33f78b17f08d37|Raadsvragen GemeenteBelangen Toekomst Theehuis en midgetgolfbaan in het Emmapark te Medemblik|Raadsvragen · antwoord 2026-12-01",
       "report_pass": "2026-12-11T00:01:21+00:00"
     },
@@ -41853,7 +43336,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/b12f0741-a231-48be-bfd4-735d9b9bb795"
         }
       ],
-      "content_checked": "2026-12-10T16:03:59+00:00",
+      "content_checked": "2026-12-11T16:17:56+00:00",
       "kw_sig": "5ae1c58d6943|2ec843e16ca3ef460d7c4603aaae55f5291cc666d9ece5ab539a1dc18c960cda|Raadsvragen Hart voor Medemblik verkeersveiligheid Koggenrandweg|Raadsvragen · antwoord 2026-12-01",
       "report_pass": "2026-12-11T00:01:21+00:00"
     },
@@ -43237,7 +44720,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/35efbe9c-6e73-4201-9229-4aef5d496e98"
         }
       ],
-      "content_checked": "2026-12-11T10:04:44+00:00",
+      "content_checked": "2026-12-11T16:18:36+00:00",
       "kw_sig": "5ae1c58d6943|54ced3711702078b5fe6a2adb21a55b440d5aaddc4c53a84a51bdc6504599ec7|Verkeerskundige ontsluiting en landschappelijke inpassing toekomstig bedrijventerrein|"
     },
     "60fa06bfa4cbd385b8a00714d039272a71e903ec09a08fa16067685574b86761": {
@@ -56466,1144 +57949,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "5ae1c58d6943||Heb jij Moosie, Aslan of Luna gezien? Deze vier huisdieren worden in Medemblik vermist|"
     },
-    "1b07cece1a704d5c44206b731d44bac4454a7b9d5c413f346621ae1f5c1a67c2": {
-      "title": "05.F Gemeente Hoorn - Wilde motie Toenemende dak- en thuisloosheid vraagt om landelijke actie",
-      "url": "https://raad.koggenland.nl/Documenten/05-F-Gemeente-Hoorn-Wilde-motie-Toenemende-dak-en-thuisloosheid-vraagt-om-landelijke-actie.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:33+00:00",
-      "last_change": "2026-11-22T13:16:33+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-F-Gemeente-Hoorn-Wilde-motie-Toenemende-dak-en-thuisloosheid-vraagt-om-landelijke-actie.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.F Gemeente Hoorn - Wilde motie Toenemende dak- en thuisloosheid vraagt om landelijke actie|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:56+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:33+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 90 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "EEMOORN",
-            "partij voor",
-            "Hart"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "6f5c2c8efbf8e2d72a6b02ffff0cf1cfff4740ab0543c9a33d16428253caa5b3": {
-      "title": "05.E Gemeente Enkhuizen - Aangenomen amendement Stichting KCR2",
-      "url": "https://raad.koggenland.nl/Documenten/05-E-Gemeente-Enkhuizen-Aangenomen-amendement-Stichting-KCR2.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:32+00:00",
-      "last_change": "2026-11-22T13:16:32+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "motie_status": "Aangenomen",
-      "file_url": "https://raad.koggenland.nl/Documenten/05-E-Gemeente-Enkhuizen-Aangenomen-amendement-Stichting-KCR2.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.E Gemeente Enkhuizen - Aangenomen amendement Stichting KCR2|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:57+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:32+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 71 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Amendement",
-            "(overeenkomstig artikel 34 van het Reglement van Orde)",
-            "Titel: wijzigen besluit instellen KCR2"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "77bd2e904ce7b98070602208cc54cbd1da01ce47c77f1679b1bed749f6f2961a": {
-      "title": "05.B Gemeente Zoetermeer - Aangenomen motie Solidair met bedreigde collega's",
-      "url": "https://raad.koggenland.nl/Documenten/05-B-Gemeente-Zoetermeer-Aangenomen-motie-Solidair-met-bedreigde-collega-s.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:31+00:00",
-      "last_change": "2026-11-22T13:16:31+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "motie_status": "Aangenomen",
-      "file_url": "https://raad.koggenland.nl/Documenten/05-B-Gemeente-Zoetermeer-Aangenomen-motie-Solidair-met-bedreigde-collega-s.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.B Gemeente Zoetermeer - Aangenomen motie Solidair met bedreigde collega's|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:46+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:31+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 81 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "ZOETERÍIIETR",
-            "M[T TIKÀÅft,VOOR IIKÀÅR",
-            "ZOETERMEER"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "87505bb909e634196af56fbc9ffbc62632f8e872138def4ace465ff4ff68b7b8": {
-      "title": "05.A Gemeente Zaanstad - Motie vreemd aan de orde Solidariteit met bedreigde collega's",
-      "url": "https://raad.koggenland.nl/Documenten/05-A-Gemeente-Zaanstad-Motie-vreemd-aan-de-orde-Solidariteit-met-bedreigde-collega-s.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:30+00:00",
-      "last_change": "2026-11-22T13:16:30+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-A-Gemeente-Zaanstad-Motie-vreemd-aan-de-orde-Solidariteit-met-bedreigde-collega-s.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.A Gemeente Zaanstad - Motie vreemd aan de orde Solidariteit met bedreigde collega's|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:58+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:30+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 34 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "From: Mailbox Raadsgriffie <Raadsgriffie@zaanstad.nl>",
-            "Sent: maandag 22 juni 2026 15:13:40",
-            "To: Mailbox Raadsgriffie"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "c596b888e14225d04400b3651423cdd427924e7ec9925c4389aaab5104a7a45d": {
-      "title": "05.20 Inwoner - brief aan de raad over de asielopvang (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-20-Inwoner-brief-aan-de-raad-over-de-asielopvang-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:29+00:00",
-      "last_change": "2026-11-22T13:16:29+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-20-Inwoner-brief-aan-de-raad-over-de-asielopvang-Geanonimiseerd.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.20 Inwoner - brief aan de raad over de asielopvang (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_hits": [
-        "asielopvang"
-      ],
-      "kw_notified": [
-        "asielopvang"
-      ],
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:39+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:29+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 194 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Aan de leden van de gemeenteraad en de gemeenteraadsfracties",
-            "Ursem, 23 september 2026",
-            "Betreft: zorgen en vragen over het voorgenomen AZC aan de Julianastraat 33 in"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "231a6ca2e2ba293201c01127a5c421546233a5a77f3c4da857a73fcbf71bc7ea": {
-      "title": "05.21 Inwoners - Mail Verkeersontsluiting en verkeersbelasting nieuwbouw Bovebo (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-21-Inwoners-Mail-Verkeersontsluiting-en-verkeersbelasting-nieuwbouw-Bovebo-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:29+00:00",
-      "last_change": "2026-11-22T13:16:29+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-21-Inwoners-Mail-Verkeersontsluiting-en-verkeersbelasting-nieuwbouw-Bovebo-Geanonimiseerd.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.21 Inwoners - Mail Verkeersontsluiting en verkeersbelasting nieuwbouw Bovebo (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:55+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:29+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 42 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "-----Oorspronkelijk bericht-----",
-            "Van: <",
-            "@hotmail.com>"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "54b2e77aa527c6e73f90c86932aeb1f522f851e149255cd4f27ecfe16acdd6df": {
-      "title": "05.18 Mail Inwoner - Ursemmerhof (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-18-Mail-Inwoner-Ursemmerhof-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:28+00:00",
-      "last_change": "2026-11-22T13:16:28+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-18-Mail-Inwoner-Ursemmerhof-Geanonimiseerd.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.18 Mail Inwoner - Ursemmerhof (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:50+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 20 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Van:",
-            "Verzonden: dinsdag 22 september 2026 01:22",
-            "Aan:"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "16d8bc921ea194c3818c4a82cddd8f73f59578f17e975af83d48c9af9e7d522d": {
-      "title": "05.19 Koninklijke Horeca Nederland - Brief Strijd tegen wegwerpplastic",
-      "url": "https://raad.koggenland.nl/Documenten/05-19-Koninklijke-Horeca-Nederland-Brief-Strijd-tegen-wegwerpplastic.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:28+00:00",
-      "last_change": "2026-11-22T13:16:28+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-19-Koninklijke-Horeca-Nederland-Brief-Strijd-tegen-wegwerpplastic.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.19 Koninklijke Horeca Nederland - Brief Strijd tegen wegwerpplastic|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:51+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 112 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "KONINKLIJK VERBOND VAN ONDERNEMERS HORECA.",
-            "EN AANVERWANT BEDRIJF.",
-            "HORECA NEDERLAND."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "8a02011401dd552e16bf0e1d3f521538cb1a632f99aba71ce7d69eb9b2755c2a": {
-      "title": "05.16 Vereniging DURF-Urg. verz. onderzoek ontwikkelingen Ursemmerhof en gemeentelijk voorkeursrecht",
-      "url": "https://raad.koggenland.nl/Documenten/05-16-Vereniging-DURF-Urg-verz-onderzoek-ontwikkelingen-Ursemmerhof-en-gemeentelijk-voorkeursrecht.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:27+00:00",
-      "last_change": "2026-11-22T13:16:27+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-16-Vereniging-DURF-Urg-verz-onderzoek-ontwikkelingen-Ursemmerhof-en-gemeentelijk-voorkeursrecht.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.16 Vereniging DURF-Urg. verz. onderzoek ontwikkelingen Ursemmerhof en gemeentelijk voorkeursrecht|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:37+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:27+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 214 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "van: EN <eomnain-com=",
-            "Verzonden: donderdag 17 september 2026 13:55",
-            "Aan: NN <ekoogenland.nl>;"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "4f83a9fcdffc1cc92659c3b3e19f1982f405ee5b614d6d1352e8aee6ed1d15d8": {
-      "title": "05.17 Onderzoeksraad voor Veiligheid - Brief en rapport Veiligheid van kinderen in de asielnoodopvan",
-      "url": "https://raad.koggenland.nl/Documenten/05-17-Onderzoeksraad-voor-Veiligheid-Brief-en-rapport-Veiligheid-van-kinderen-in-de-asielnoodopvan.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:27+00:00",
-      "last_change": "2026-11-22T13:16:27+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-17-Onderzoeksraad-voor-Veiligheid-Brief-en-rapport-Veiligheid-van-kinderen-in-de-asielnoodopvan.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.17 Onderzoeksraad voor Veiligheid - Brief en rapport Veiligheid van kinderen in de asielnoodopvan|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:41+00:00",
-      "kw_notified": [
-        "asielopvang"
-      ],
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:27+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 6259 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "1 van 2",
-            "Lange Voorhout 9, 2514 EA Den Haag",
-            "Postbus 95404, 2509 CK Den Haag"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "03038092d3fa2cbabbe07f94578f5dd37c2893992f9b734ff5b3dd2b39077160": {
-      "title": "05.14 Brief en bijlage Kennisnetwerk participatie en uitdaagrecht - Kansen met het Uitdaagrecht",
-      "url": "https://raad.koggenland.nl/Documenten/05-14-Brief-en-bijlage-Kennisnetwerk-participatie-en-uitdaagrecht-Kansen-met-het-Uitdaagrecht.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:26+00:00",
-      "last_change": "2026-11-22T13:16:26+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-14-Brief-en-bijlage-Kennisnetwerk-participatie-en-uitdaagrecht-Kansen-met-het-Uitdaagrecht.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.14 Brief en bijlage Kennisnetwerk participatie en uitdaagrecht - Kansen met het Uitdaagrecht|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:39+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:26+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 861 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Aan de gemeenteraad",
-            "Santpoort-Noord, 14 september 2026",
-            "Geachte raad,"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "7eac969d505d6e4362ebf28e01da237974d7faff5f6b27763103e4d87c27a1a9": {
-      "title": "05.15 Volt - Verzoek aanpassen artikel 7 VNG model subsidie regeling decentrale politieke partijen",
-      "url": "https://raad.koggenland.nl/Documenten/05-15-Volt-Verzoek-aanpassen-artikel-7-VNG-model-subsidie-regeling-decentrale-politieke-partijen.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:26+00:00",
-      "last_change": "2026-11-22T13:16:26+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-15-Volt-Verzoek-aanpassen-artikel-7-VNG-model-subsidie-regeling-decentrale-politieke-partijen.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.15 Volt - Verzoek aanpassen artikel 7 VNG model subsidie regeling decentrale politieke partijen|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:50+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:26+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 192 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Oproep: kies voor eerlijke verdeling van partijsubsidie",
-            "Beste Colleges, Raden en Provinciale Staten,",
-            "Dit document gaat over de verdeling van €5,45 miljoen subsidie aan alle decentrale politieke"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "43b0e33d4af22652ef86cc2f14dc3f66d2d3acaf0b2f0809218e0b9f90b7f4c8": {
-      "title": "05.13 Brief MD Wereld-WC-Dag - Wat deed uw gemeente afgelopen jaar om toiletvriendelijker te worden?",
-      "url": "https://raad.koggenland.nl/Documenten/05-13-Brief-MD-Wereld-WC-Dag-Wat-deed-uw-gemeente-afgelopen-jaar-om-toiletvriendelijker-te-worden.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:25+00:00",
-      "last_change": "2026-11-22T13:16:25+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-13-Brief-MD-Wereld-WC-Dag-Wat-deed-uw-gemeente-afgelopen-jaar-om-toiletvriendelijker-te-worden.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.13 Brief MD Wereld-WC-Dag - Wat deed uw gemeente afgelopen jaar om toiletvriendelijker te worden?|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:36+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:25+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 33 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Geacht raadslid,",
-            "Op 19 november is het Wereld-WC-Dag.",
-            "Op deze dag publiceert MDL Fonds haar"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "ca9e81cf376da97eadc274747e759c29a753c14e05b9cb29a37981934cac1032": {
-      "title": "05.11 Brief BeWonersCommissie Rozenstaete - Politiek Afvalverwerking (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-11-Brief-BeWonersCommissie-Rozenstaete-Politiek-Afvalverwerking-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:24+00:00",
-      "last_change": "2026-11-22T13:16:24+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-11-Brief-BeWonersCommissie-Rozenstaete-Politiek-Afvalverwerking-Geanonimiseerd.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.11 Brief BeWonersCommissie Rozenstaete - Politiek Afvalverwerking (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:43+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:24+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 47 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Geacht partijbestuur,",
-            "Enige tijd geleden ontvingen wij als BeWonersCommissie Rozenstaete signalen, dat",
-            "er waarschijnlijk in 2027 een ander systeem gehanteerd gaat worden met betrekking"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "44072f7554ff04155ac02d82f19ae908d47d88444b9dabea63d5b75a301e930d": {
-      "title": "05.12 Particulier - Mail Waterleiding natuurgebieden (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-12-Particulier-Mail-Waterleiding-natuurgebieden-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:24+00:00",
-      "last_change": "2026-11-22T13:16:24+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-12-Particulier-Mail-Waterleiding-natuurgebieden-Geanonimiseerd.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.12 Particulier - Mail Waterleiding natuurgebieden (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:48+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:24+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 177 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Van: DJ P",
-            "Me 2hoocom> (geanonimiseerd)",
-            "Verzonden: woensdag 9 september 2026 16:37"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "06a7e11d28063165045f8e97e7ea4d8cf84fa8725b402d050ebdaff7f3abe081": {
-      "title": "05.09 Mail Inwoner - Bovebo project Hensbroek (Geanonimiseerd)",
-      "url": "https://raad.koggenland.nl/Documenten/05-09-Mail-Inwoner-Bovebo-project-Hensbroek-Geanonimiseerd.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:23+00:00",
-      "last_change": "2026-11-22T13:16:23+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-09-Mail-Inwoner-Bovebo-project-Hensbroek-Geanonimiseerd.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.09 Mail Inwoner - Bovebo project Hensbroek (Geanonimiseerd)|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:38+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:23+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 15 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "an: WMeouicknet.nl- (geanonimiseerd) (geanonimiseerd)(geanonimiseerd)",
-            "Verzonden: zaterdag 29 augustus 2026 15:01",
-            "Aan: Griffie Koggenland SWMekoogentand.nl> (geanonimiseerd)"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "656fe5bb68ea763801a94901fd6f130b9b849df47fcf514d6f65d089264f7966": {
-      "title": "05.10 Mail NVvTO - Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplichtwet",
-      "url": "https://raad.koggenland.nl/Documenten/05-10-Mail-NVvTO-Oproep-tot-zorgvuldig-handelen-bij-artikel-5-onder-b-Leerplichtwet.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:23+00:00",
-      "last_change": "2026-11-22T13:16:23+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-10-Mail-NVvTO-Oproep-tot-zorgvuldig-handelen-bij-artikel-5-onder-b-Leerplichtwet.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.10 Mail NVvTO - Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplichtwet|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:38+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:23+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 61 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Van: bestuur@nvvto.nl <bestuur@nvvto.nl>",
-            "Verzonden: vrijdag 4 september 2026 17:10",
-            "Onderwerp: Oproep tot zorgvuldig handelen bij artikel 5 onder b Leerplicht wet"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "bfe8278bd153726ce681a4c5654ff7d908d2b3c7234c16ed4f6ef6c09ea1b325": {
-      "title": "05.08 Victor Gymsportvereniging - Brief Gymzaal Victor Gymsportvereniging en basisschool De Caegh",
-      "url": "https://raad.koggenland.nl/Documenten/05-08-Victor-Gymsportvereniging-Brief-Gymzaal-Victor-Gymsportvereniging-en-basisschool-De-Caegh.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:22+00:00",
-      "last_change": "2026-11-22T13:16:22+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-08-Victor-Gymsportvereniging-Brief-Gymzaal-Victor-Gymsportvereniging-en-basisschool-De-Caegh.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.08 Victor Gymsportvereniging - Brief Gymzaal Victor Gymsportvereniging en basisschool De Caegh|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:41+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:22+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 49 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Victor Gymsportvereniging Obdam",
-            "MN > ooo cen (geanonimiseerd)",
-            "SKO West-Friesland"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "8dc54ee05d592bb89642b6eff8eae3cd0713a20eeaba1fe3057ce7e402579b0b": {
-      "title": "05.06 Burgerinitiatief Ons Koggenland - Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord",
-      "url": "https://raad.koggenland.nl/Documenten/05-06-Burgerinitiatief-Ons-Koggenland-Ontwikkelingen-omtrent-bedrijventerrein-Vredemaker-Noord.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:21+00:00",
-      "last_change": "2026-11-22T13:16:21+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-06-Burgerinitiatief-Ons-Koggenland-Ontwikkelingen-omtrent-bedrijventerrein-Vredemaker-Noord.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.06 Burgerinitiatief Ons Koggenland - Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:40+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:21+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 86 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Avenhorn, 20-08-2026",
-            "Onderwerp:",
-            "Ontwikkelingen omtrent bedrijventerrein Vredemaker Noord"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "a8459cdc13204b4706b0af57fd976ccbbf20c4ecd752c0ade773a4b107077c03": {
-      "title": "05.04 Inwoner - Herinrichting vogelwijk Obdam",
-      "url": "https://raad.koggenland.nl/Documenten/05-04-Inwoner-Herinrichting-vogelwijk-Obdam-1.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:16:20+00:00",
-      "last_change": "2026-11-22T13:16:20+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-04-Inwoner-Herinrichting-vogelwijk-Obdam-1.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.04 Inwoner - Herinrichting vogelwijk Obdam|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:35+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:16:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 36 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Aan: burgemeester en wethouders van de gemeente Koggenland.",
-            "cc: _ alle gemeenteraadsleden.",
-            "PE, 9 uti 2026 (geanonimiseerd)"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "1dc1e24c0661089179a85af767a6d3b39e5759eceedc77b1403e23b78049ea3a": {
-      "title": "05.01 Inwoner - Werkwijze Handhaving",
-      "url": "https://raad.koggenland.nl/Documenten/05-01-Inwoner-Werkwijze-Handhaving.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:01:50+00:00",
-      "last_change": "2026-11-22T13:01:50+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-01-Inwoner-Werkwijze-Handhaving.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.01 Inwoner - Werkwijze Handhaving|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:36+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:01:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 36 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "Beste leden van de raad,",
-            "ik wil de werkwijze van Handhaving onder de aandacht brengen want naar mijn gevoel",
-            "valt daar niet veel mee te bereiken."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "0b04de0ab242addacf3d7f96cdaf05308bbb6aaa7fa4d0ab25bd1facb05c6fd1": {
-      "title": "05.02 Westfriese Bibliotheken - Jaarverslag 2025",
-      "url": "https://raad.koggenland.nl/Documenten/05-02-Westfriese-Bibliotheken-Jaarverslag-2025.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:01:50+00:00",
-      "last_change": "2026-11-22T13:01:50+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-02-Westfriese-Bibliotheken-Jaarverslag-2025.pdf",
-      "rapport": "Ingekomen stuk",
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.02 Westfriese Bibliotheken - Jaarverslag 2025|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken · Ingekomen stuk",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:37+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:01:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 1098 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "1 Jaarverslag Westfriese Bibliotheken 2025",
-            "Jaarverslag",
-            "2025"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "2d8f0bd8d81e58c3bd612fc8f0f397415150ad988269a86373fb04b453eb338b": {
-      "title": "04.03 Provincie Noord-Holland - Brief Gemeenschappelijk Financieel Toezichtkader 2026",
-      "url": "https://raad.koggenland.nl/Documenten/04-03-Provincie-Noord-Holland-Brief-Gemeenschappelijk-Financieel-Toezichtkader-2026.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-22T13:01:48+00:00",
-      "last_change": "2026-11-22T13:01:48+00:00",
-      "hash": "",
-      "revisions": 2,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.04 Informatie vanuit samenwerkingsverbanden"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/04-03-Provincie-Noord-Holland-Brief-Gemeenschappelijk-Financieel-Toezichtkader-2026.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.04 Informatie vanuit samenwerkingsverbanden",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.04 Informatie vanuit samenwerkingsverbanden",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|04.03 Provincie Noord-Holland - Brief Gemeenschappelijk Financieel Toezichtkader 2026|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.04 Informatie vanuit samenwerkingsverbanden",
-      "missing_count": 0,
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450",
-      "content_checked": "2026-12-04T16:02:34+00:00",
-      "changes": [
-        {
-          "at": "2026-11-22T13:01:48+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 2532 verwijderd of vervangen",
-          "added": [
-            "Beveiligingscontrole",
-            "Wij controleren uw verbinding.",
-            "Dit duurt slechts enkele seconden."
-          ],
-          "removed": [
-            "POSTBUS 3007 | 2001 DA HAARLEM Gedeputeerde Staten",
-            "Aan de gemeenteraden van de provincie Noord-Holland.",
-            "B&S/Unit Toezicht"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "624052c342b1598ea2e2aa2546a5ebee4c47c7e9b1a3c1ef6e6da538a8a1990f": {
       "title": "RV Zienswijze oprichting en deelname stichting KCR2",
       "url": "https://raad.koggenland.nl/Documenten/RV-Zienswijze-oprichting-en-deelname-stichting-KCR2.pdf",
@@ -59634,7 +59979,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/b40e8b2c-9096-493f-bde0-08ca5593af6c"
         }
       ],
-      "content_checked": "2026-12-10T16:04:19+00:00",
+      "content_checked": "2026-12-11T16:18:14+00:00",
       "kw_sig": "5ae1c58d6943|27cc957c7a9a74af01d99bf5e167c2b11c727c741f6e73f3308257db15108e62|Resultaten tweede enquête Dorpspanel Wervershoof inzake woningbouw in Wervershoof|Ingekomen stukken",
       "report_pass": "2026-12-11T00:01:21+00:00"
     },
@@ -59683,7 +60028,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/06f4abb5-1aa6-4162-9d04-25c8080bb544"
         }
       ],
-      "content_checked": "2026-12-10T16:04:08+00:00",
+      "content_checked": "2026-12-11T16:18:05+00:00",
       "kw_sig": "5ae1c58d6943|98e58fd0e97381b2f11205ae54efc01fd55f7d3e9067b58b56fe5dac14b34ddb|Reactie op verkeersadvies kruispunt Zeedijk - Kagerdijk en aanvullende reactie (19/10)|Ingekomen stukken",
       "report_pass": "2026-12-11T00:01:21+00:00"
     },
@@ -63307,7 +63652,7 @@
       "excerpt": "Raadscommissie donderdag 3 december 2026 · agendapunt 7 Actieve informatie van het college",
       "missing_count": 0,
       "text_hash": "6a24646e9f99ba0230de76e747987f6ea27574d5c5c23d585a3d7a391edbcdf5",
-      "content_checked": "2026-12-11T10:04:42+00:00",
+      "content_checked": "2026-12-11T16:18:33+00:00",
       "kw_sig": "5ae1c58d6943|6a24646e9f99ba0230de76e747987f6ea27574d5c5c23d585a3d7a391edbcdf5|01 Beantwoording commissievragen Hart voor Medemblik UIT raadscie. 29-10 agendapunt 7 Actieve informatie|Raadscommissie donderdag 3 december 2026 · agendapunt 7 Actieve informatie van het college"
     },
     "70c4cb16b6bd38716bcb12cdddabf15a4f141d0115fef0ac49349f20dc114871": {
@@ -69509,7 +69854,7 @@
           "u": "https://medemblik.bestuurlijkeinformatie.nl/Document/View/f6e8f081-af48-4f68-95a7-308148ea3cd3"
         }
       ],
-      "content_checked": "2026-12-04T16:03:18+00:00",
+      "content_checked": "2026-12-11T16:17:49+00:00",
       "kw_sig": "5ae1c58d6943|17a790ea38eada214fcfd400e8982d00008f7fb3a238a354e0c7b475adb7cf81|Raadsvragen MORGEN! over regels en bouw Molenblik|Raadsvragen · antwoord 2026-11-17",
       "report_pass": "2026-12-11T00:01:21+00:00"
     },
@@ -88805,71 +89150,6 @@
       "doc_date_label": "vergaderdatum",
       "last_seen": "2026-12-11",
       "kw_sig": "5ae1c58d6943||Beeldvormende commissievergadering Bestuur en Bedrijfsvoering 7 december 2026 19:30|"
-    },
-    "5be7af3c0bff14ad3cd586fd7626cf506ff364b20a5ae8785c6cd9f48cabe081": {
-      "title": "05.C Gemeente Hengelo - Motie Een aanval op 1 is een aanval op allen",
-      "url": "https://raad.koggenland.nl/Documenten/05-C-Gemeente-Hengelo-Motie-Een-aanval-op-1-is-een-aanval-op-allen.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-05T09:04:28+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "file_url": "https://raad.koggenland.nl/Documenten/05-C-Gemeente-Hengelo-Motie-Een-aanval-op-1-is-een-aanval-op-allen.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.C Gemeente Hengelo - Motie Een aanval op 1 is een aanval op allen|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "file_hash": "b031044bf9b85b257ba815063fa4ef31deb69b241805c26fa05c8a5d6597b449",
-      "content_checked": "2026-12-04T16:02:59+00:00",
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450"
-    },
-    "9144dd43d5e0b32f606c7c69f7d4b44a22f73642fc92b513604166374802150e": {
-      "title": "05.D Gemeente Opmeer - Aangenomen amendement Stichting KCR2",
-      "url": "https://raad.koggenland.nl/Documenten/05-D-Gemeente-Opmeer-Aangenomen-amendement-Stichting-KCR2.pdf",
-      "source": "Raadsstukken",
-      "gemeente": "koggenland",
-      "first_seen": "2026-11-05T09:04:28+00:00",
-      "updated": "2026-11-05T09:04:28+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "kind": "raadsdocument",
-      "meetings": [
-        {
-          "date": "2026-10-05",
-          "meeting": "Gemeenteraad 5 oktober 2026 20:00",
-          "agendapunt": "2.07.05 Overige ingekomen stukken"
-        }
-      ],
-      "motie_status": "Aangenomen",
-      "file_url": "https://raad.koggenland.nl/Documenten/05-D-Gemeente-Opmeer-Aangenomen-amendement-Stichting-KCR2.pdf",
-      "rapport": null,
-      "doc_date": "2026-10-05",
-      "doc_date_label": "vergaderdatum",
-      "meeting_title": "Gemeenteraad 5 oktober 2026 20:00",
-      "agendapunt": "2.07.05 Overige ingekomen stukken",
-      "last_seen": "2026-11-21",
-      "excerpt": "Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "kw_sig": "5ae1c58d6943|e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450|05.D Gemeente Opmeer - Aangenomen amendement Stichting KCR2|Gemeenteraad 5 oktober 2026 20:00 · agendapunt 2.07.05 Overige ingekomen stukken",
-      "missing_count": 0,
-      "file_hash": "51b490635636e74fc92efd785e30ce5fe0eb54a5cf1c1958b401a51ed6e2544d",
-      "content_checked": "2026-12-04T16:03:00+00:00",
-      "text_hash": "e61cccef3627fec5ddfebebe88f7b575e6d5b22ead18390cddf076b6b1473450"
     },
     "d6c64948c925f074e6737848bc406f80f0896d9c7444bc5102420e70434f1ccd": {
       "title": "Beeldvormende commissievergadering Sociaal Domein 14 september 2026 19:30",
@@ -244531,46 +244811,46 @@
   "status": {
     "medemblik": {
       "Nieuws": {
-        "checked": "2026-12-11T16:01:37+00:00",
+        "checked": "2026-12-11T16:16:00+00:00",
         "ok": true,
         "count": 10,
         "note": "Alleen de eerste nieuwspagina (de 12 nieuwste berichten)."
       },
       "Collegebesluiten": {
-        "checked": "2026-12-11T16:01:38+00:00",
+        "checked": "2026-12-11T16:16:01+00:00",
         "ok": true,
         "count": 0,
         "note": "Alleen de besluiten op de huidige pagina; het archief met oudere besluiten niet."
       },
       "Openbare informatie": {
-        "checked": "2026-12-11T16:01:39+00:00",
+        "checked": "2026-12-11T16:16:02+00:00",
         "ok": true,
         "count": 4,
         "note": "Alleen de links op deze pagina."
       },
       "Raadsportaal": {
-        "checked": "2026-12-11T16:01:39+00:00",
+        "checked": "2026-12-11T16:16:02+00:00",
         "ok": true,
         "count": 27,
         "note": "Startpagina van het raadsportaal (vergaderingen en de nieuwste overzichtsitems)."
       },
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T16:01:04+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "ok": true,
         "count": 165,
         "new": 0,
         "note": "Laatste 30 dagen: 165 van 165 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T16:01:27+00:00",
+        "checked": "2026-12-11T16:15:52+00:00",
         "ok": false,
-        "count": 9,
+        "count": 8,
         "new": 0,
-        "error": "Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
-        "note": "9 van 16 vergaderingen in venster bijgewerkt; 497 documenten bekend. Dekking: vergaderingen van 2026-10-12 t/m 2027-01-25 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
+        "error": "Informatiebijeenkomst 2026-12-10: 403 Client Error: Forbidden for url: https://medemblik.bestu; Gemeenteraad 2026-11-26: 403 Client Error: Forbidden for url: https://medemblik.bestu",
+        "note": "8 van 16 vergaderingen in venster bijgewerkt; 497 documenten bekend. Dekking: vergaderingen van 2026-10-12 t/m 2027-01-25 (Gemeenteraad, Raadscommissie, Presidium, Auditcommissie, Informatiebijeenkomst, Themabijeenkomst). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-11T16:01:35+00:00",
+        "checked": "2026-12-11T16:15:59+00:00",
         "ok": true,
         "count": 301,
         "new": 0,
@@ -244578,32 +244858,32 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Informatienota's 2153, Ingekomen stukken 3199, Jaarplannen en jaarverslagen 1, Moties en amendementen 427, Raadsvragen 1420, Rekenkamer 54, Toezeggingen 341). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "In de media": {
-        "checked": "2026-12-11T16:01:39+00:00",
+        "checked": "2026-12-11T16:16:02+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Documentcontrole": {
-        "checked": "2026-12-11T16:03:02+00:00",
+        "checked": "2026-12-11T16:18:41+00:00",
         "ok": false,
-        "count": 39,
-        "errors": 2,
-        "note": "39 documenten gecontroleerd (5 pdf), 2673 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "count": 45,
+        "errors": 4,
+        "note": "45 documenten gecontroleerd (4 pdf), 2673 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Meldingen": {
-        "checked": "2026-12-11T16:03:02+00:00",
+        "checked": "2026-12-11T16:18:41+00:00",
         "ok": true,
         "note": "Pushmeldingen actief (ntfy); deze run 1 bericht(en). Dagelijkse samenvatting actief, elke dag vanaf 07:00 (laatste: 2026-12-11).",
         "error": null
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T16:03:02+00:00",
+        "checked": "2026-12-11T16:18:41+00:00",
         "ok": true,
-        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 28 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
+        "note": "3 trefwoord(en) in trefwoorden.txt: 380 kV, asielopvang, Bloesemgaerde. Deze run 25 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T16:02:05+00:00",
+        "checked": "2026-12-11T16:17:14+00:00",
         "ok": true,
         "count": 2,
         "note": "2 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
@@ -244619,21 +244899,21 @@
     },
     "koggenland": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T16:01:41+00:00",
+        "checked": "2026-12-11T16:16:03+00:00",
         "ok": true,
         "count": 84,
         "new": 0,
         "note": "Laatste 30 dagen: 84 van 84 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Nieuws": {
-        "checked": "2026-12-11T16:01:42+00:00",
+        "checked": "2026-12-11T16:16:39+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "Collegebesluiten": {
-        "checked": "2026-12-11T16:01:42+00:00",
+        "checked": "2026-12-11T16:16:46+00:00",
         "ok": true,
         "count": 268,
         "new": 0,
@@ -244641,35 +244921,35 @@
         "error": null
       },
       "Woo-verzoeken": {
-        "checked": "2026-12-11T16:01:43+00:00",
+        "checked": "2026-12-11T16:16:47+00:00",
         "ok": true,
         "count": 16,
         "note": "Alleen de links op de overzichtspagina Woo-verzoeken."
       },
       "In de media": {
-        "checked": "2026-12-11T16:01:43+00:00",
+        "checked": "2026-12-11T16:16:47+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T16:01:41+00:00",
+        "checked": "2026-12-11T16:16:39+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "new": 0,
         "error": null,
-        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 0 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-12 en 2027-01-25, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
+        "note": "raad.koggenland.nl (GO. vergaderen), via martijn-media.nl: het IP-adres daarvan is door de griffie uitgezonderd van de botcontrole. 1 vergaderpagina's bijgewerkt, 9 vergaderingen tussen 2026-10-12 en 2027-01-25, 236 documenten bekend. Komende drie weken elk half uur, de rest elke 6 uur."
       }
     },
     "opmeer": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "ok": true,
         "count": 47,
         "new": 0,
         "note": "Laatste 30 dagen: 47 van 47 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T16:01:58+00:00",
+        "checked": "2026-12-11T16:17:03+00:00",
         "ok": false,
         "count": 7,
         "new": 0,
@@ -244677,7 +244957,7 @@
         "note": "7 van 9 vergaderingen in venster bijgewerkt; 207 documenten bekend. Dekking: vergaderingen van 2026-10-12 t/m 2027-01-25 (Besluitvormende raadsvergadering, Oordeelsvormende raadsvergadering, Beeldvormende bijeenkomst, Auditcommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-11T16:02:05+00:00",
+        "checked": "2026-12-11T16:17:14+00:00",
         "ok": true,
         "count": 402,
         "new": 0,
@@ -244685,14 +244965,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Amendementen 76, Belangrijke documenten 13, Besluitenlijsten burgemeester 3, Besluitenlijsten college 321, Ingekomen stukken 1227, Moties 88, Politieke vragen 74, Raadsinformatiebrieven 607, Thema's 25, Toezeggingen 96, Verslagen auditcommissie 2023-2025 11). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-11T16:02:05+00:00",
+        "checked": "2026-12-11T16:17:14+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-11T16:02:05+00:00",
+        "checked": "2026-12-11T16:17:14+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -343869,7 +344149,7 @@
   "state": {
     "meetings": {
       "860d833d-742e-4b8d-b819-1b300455d480": {
-        "checked": "2026-12-11T16:01:04+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Gemeenteraad",
         "date": "2026-12-17",
         "label": "donderdag 17 december 2026",
@@ -343897,7 +344177,7 @@
         ]
       },
       "7a2ae701-743b-4c66-bc69-1ea646ee2483": {
-        "checked": "2026-12-11T16:01:04+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-26",
         "label": "donderdag 26 november 2026",
@@ -343918,7 +344198,7 @@
         ]
       },
       "8eadc9f7-a7ae-44ad-a78e-3596c9796e5d": {
-        "checked": "2026-12-11T16:01:04+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Gemeenteraad",
         "date": "2026-11-12",
         "label": "donderdag 12 november 2026",
@@ -344038,7 +344318,7 @@
         "gemeente": "medemblik"
       },
       "bedc4215-5f41-43f8-809b-e789157c64fd": {
-        "checked": "2026-12-11T16:01:04+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Raadscommissie",
         "date": "2026-12-03",
         "label": "donderdag 3 december 2026",
@@ -344226,7 +344506,7 @@
         "gemeente": "medemblik"
       },
       "ffb84298-f0ef-4890-ba06-bf40c3c65e6b": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Presidium",
         "date": "2026-12-07",
         "label": "maandag 7 december 2026",
@@ -344388,7 +344668,7 @@
         "gemeente": "medemblik"
       },
       "1dc4ba0e-a89b-467e-b615-34fd5495c2a1": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Auditcommissie",
         "date": "2026-12-09",
         "label": "woensdag 9 december 2026",
@@ -344478,7 +344758,7 @@
         ]
       },
       "d9d72e72-eece-4b27-98bd-be12fc19985f": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Informatiebijeenkomst",
         "date": "2026-10-22",
         "label": "donderdag 22 oktober 2026 Informatiebijeenkomst Programmabegroting 2027 en financiële meerjarenraming",
@@ -344530,7 +344810,7 @@
         "gemeente": "medemblik"
       },
       "0ee03b28-01dc-436b-9b5a-a77f83d3d9d1": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Themabijeenkomst",
         "date": "2026-10-26",
         "label": "maandag 26 oktober 2026",
@@ -344545,7 +344825,7 @@
         ]
       },
       "1748f967-2b06-4aa4-9c8c-de75df138b17": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "type": "Themabijeenkomst",
         "date": "2026-11-19",
         "label": "donderdag 19 november 2026",
@@ -344584,7 +344864,7 @@
         "gemeente": "medemblik"
       },
       "9e498f8b-07fb-4377-b5e8-9ffbcc166e5b": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-10",
@@ -344614,7 +344894,7 @@
         ]
       },
       "9db3d2d0-d809-425c-a0dc-b2b8e08c4ac2": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-11-05",
@@ -344719,7 +344999,7 @@
         "label": "donderdag 12 februari 2026"
       },
       "56ef18cd-49e9-4512-858b-8762d2fe88c5": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-11-26",
@@ -344746,7 +345026,7 @@
         ]
       },
       "c16dc8fa-97c1-4f3a-a428-0f8ce219a1a7": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Oordeelsvormende raadsvergadering",
         "date": "2026-10-22",
@@ -344808,7 +345088,7 @@
         "label": "donderdag 29 januari 2026"
       },
       "9efff6d9-1f0a-488c-a27c-b1f54410f4bd": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Beeldvormende bijeenkomst",
         "date": "2026-11-19",
@@ -344913,7 +345193,7 @@
         "agenda": []
       },
       "2ec7cac3-575e-45c6-aacf-f9372f126ae4": {
-        "checked": "2026-12-11T15:45:36+00:00",
+        "checked": "2026-12-11T16:15:33+00:00",
         "gemeente": "medemblik",
         "type": "Informatiebijeenkomst",
         "date": "2026-12-10",
@@ -344945,7 +345225,7 @@
         ]
       },
       "5432b0b7-951e-4544-9cb3-f87328522d5d": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Auditcommissie",
         "date": "2026-12-15",
@@ -344954,7 +345234,7 @@
         "agenda": []
       },
       "14ac8c8c-a13c-4ece-9fb6-ed68ef69f7e2": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-08",
@@ -344971,7 +345251,7 @@
         ]
       },
       "ad37029a-aaa2-4526-8964-5db57540c479": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-03",
@@ -344982,7 +345262,7 @@
         ]
       },
       "bea3d094-cad5-4eaa-9560-61b78dc8d000": {
-        "checked": "2026-12-11T16:01:44+00:00",
+        "checked": "2026-12-11T16:16:48+00:00",
         "gemeente": "opmeer",
         "type": "Besluitvormende raadsvergadering",
         "date": "2026-12-10",
@@ -345668,7 +345948,7 @@
         "tijd": "19:00"
       },
       "/Vergaderingen/Gemeenteraad/2026/14-december/20:00": {
-        "checked": "2026-12-11T15:46:27+00:00",
+        "checked": "2026-12-11T16:16:39+00:00",
         "gemeente": "koggenland",
         "type": "Gemeenteraad",
         "date": "2026-12-14",
@@ -345694,7 +345974,7 @@
       }
     },
     "go_listed": {
-      "koggenland": "2026-12-11T15:46:27+00:00"
+      "koggenland": "2026-12-11T16:16:38+00:00"
     }
   }
 }
